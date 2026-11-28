@@ -1,0 +1,970 @@
+{
+  "v2_multimodal_test_metrics": {
+    "n_samples": 3804,
+    "accuracy": 0.8885383806519453,
+    "balanced_accuracy": 0.8885678675384193,
+    "macro_f1": 0.8885272568085694,
+    "precision_fake": 0.8928944618599791,
+    "recall_fake": 0.8864107883817427,
+    "f1_fake": 0.8896408120770432,
+    "precision_real": 0.8841269841269841,
+    "recall_real": 0.8907249466950959,
+    "f1_real": 0.8874137015400956,
+    "roc_auc": 0.9520161861115289,
+    "pr_auc_fake": 0.9563046722900048,
+    "pr_auc_real": 0.9468514232041002,
+    "brier_score": 0.08417443778664742,
+    "ece": 0.012981545583557515,
+    "calibration_bins": [
+      {
+        "bin_low": 0.0,
+        "bin_high": 0.1,
+        "count": 1063,
+        "mean_pred_prob": 0.041,
+        "empirical_freq": 0.0376
+      },
+      {
+        "bin_low": 0.1,
+        "bin_high": 0.2,
+        "count": 370,
+        "mean_pred_prob": 0.146,
+        "empirical_freq": 0.1108
+      },
+      {
+        "bin_low": 0.2,
+        "bin_high": 0.3,
+        "count": 195,
+        "mean_pred_prob": 0.2501,
+        "empirical_freq": 0.1949
+      },
+      {
+        "bin_low": 0.3,
+        "bin_high": 0.4,
+        "count": 137,
+        "mean_pred_prob": 0.349,
+        "empirical_freq": 0.365
+      },
+      {
+        "bin_low": 0.4,
+        "bin_high": 0.5,
+        "count": 125,
+        "mean_pred_prob": 0.4517,
+        "empirical_freq": 0.4
+      },
+      {
+        "bin_low": 0.5,
+        "bin_high": 0.6,
+        "count": 112,
+        "mean_pred_prob": 0.5469,
+        "empirical_freq": 0.5625
+      },
+      {
+        "bin_low": 0.6,
+        "bin_high": 0.7,
+        "count": 126,
+        "mean_pred_prob": 0.648,
+        "empirical_freq": 0.6587
+      },
+      {
+        "bin_low": 0.7,
+        "bin_high": 0.8,
+        "count": 154,
+        "mean_pred_prob": 0.7545,
+        "empirical_freq": 0.7857
+      },
+      {
+        "bin_low": 0.8,
+        "bin_high": 0.9,
+        "count": 301,
+        "mean_pred_prob": 0.8577,
+        "empirical_freq": 0.8505
+      },
+      {
+        "bin_low": 0.9,
+        "bin_high": 1.0,
+        "count": 1221,
+        "mean_pred_prob": 0.9687,
+        "empirical_freq": 0.9713
+      }
+    ],
+    "uncertain_rate": 0.09858044164037855,
+    "confident_accuracy": 0.9221347331583553,
+    "confusion_matrix_labels": [
+      "Fake (0)",
+      "Real (1)"
+    ],
+    "confusion_matrix": [
+      [
+        1709,
+        219
+      ],
+      [
+        205,
+        1671
+      ]
+    ],
+    "classification_report": {
+      "Fake (0)": {
+        "precision": 0.8928944618599791,
+        "recall": 0.8864107883817427,
+        "f1-score": 0.8896408120770432,
+        "support": 1928.0
+      },
+      "Real (1)": {
+        "precision": 0.8841269841269841,
+        "recall": 0.8907249466950959,
+        "f1-score": 0.8874137015400956,
+        "support": 1876.0
+      },
+      "accuracy": 0.8885383806519453,
+      "macro avg": {
+        "precision": 0.8885107229934817,
+        "recall": 0.8885678675384193,
+        "f1-score": 0.8885272568085694,
+        "support": 3804.0
+      },
+      "weighted avg": {
+        "precision": 0.8885706479201531,
+        "recall": 0.8885383806519453,
+        "f1-score": 0.8885424789100311,
+        "support": 3804.0
+      }
+    }
+  },
+  "v2_text_fallback_test_metrics": {
+    "n_samples": 3804,
+    "accuracy": 0.8372765509989485,
+    "balanced_accuracy": 0.8373935007829849,
+    "macro_f1": 0.8372751903122915,
+    "precision_fake": 0.8468468468468469,
+    "recall_fake": 0.828838174273859,
+    "f1_fake": 0.8377457404980341,
+    "precision_real": 0.8278560250391236,
+    "recall_real": 0.8459488272921108,
+    "f1_real": 0.8368046401265489,
+    "roc_auc": 0.906101254987658,
+    "pr_auc_fake": 0.9078469737628199,
+    "pr_auc_real": 0.8946835986980273,
+    "brier_score": 0.12039956633414131,
+    "ece": 0.01732934071250516,
+    "calibration_bins": [
+      {
+        "bin_low": 0.0,
+        "bin_high": 0.1,
+        "count": 630,
+        "mean_pred_prob": 0.0624,
+        "empirical_freq": 0.054
+      },
+      {
+        "bin_low": 0.1,
+        "bin_high": 0.2,
+        "count": 556,
+        "mean_pred_prob": 0.1439,
+        "empirical_freq": 0.1349
+      },
+      {
+        "bin_low": 0.2,
+        "bin_high": 0.3,
+        "count": 318,
+        "mean_pred_prob": 0.2443,
+        "empirical_freq": 0.1918
+      },
+      {
+        "bin_low": 0.3,
+        "bin_high": 0.4,
+        "count": 221,
+        "mean_pred_prob": 0.3489,
+        "empirical_freq": 0.2896
+      },
+      {
+        "bin_low": 0.4,
+        "bin_high": 0.5,
+        "count": 192,
+        "mean_pred_prob": 0.4514,
+        "empirical_freq": 0.5
+      },
+      {
+        "bin_low": 0.5,
+        "bin_high": 0.6,
+        "count": 161,
+        "mean_pred_prob": 0.5481,
+        "empirical_freq": 0.559
+      },
+      {
+        "bin_low": 0.6,
+        "bin_high": 0.7,
+        "count": 165,
+        "mean_pred_prob": 0.6523,
+        "empirical_freq": 0.703
+      },
+      {
+        "bin_low": 0.7,
+        "bin_high": 0.8,
+        "count": 265,
+        "mean_pred_prob": 0.7513,
+        "empirical_freq": 0.766
+      },
+      {
+        "bin_low": 0.8,
+        "bin_high": 0.9,
+        "count": 434,
+        "mean_pred_prob": 0.8537,
+        "empirical_freq": 0.8548
+      },
+      {
+        "bin_low": 0.9,
+        "bin_high": 1.0,
+        "count": 862,
+        "mean_pred_prob": 0.9513,
+        "empirical_freq": 0.949
+      }
+    ],
+    "uncertain_rate": 0.1422187171398528,
+    "confident_accuracy": 0.8786392889978547,
+    "confusion_matrix_labels": [
+      "Fake (0)",
+      "Real (1)"
+    ],
+    "confusion_matrix": [
+      [
+        1598,
+        330
+      ],
+      [
+        289,
+        1587
+      ]
+    ],
+    "classification_report": {
+      "Fake (0)": {
+        "precision": 0.8468468468468469,
+        "recall": 0.828838174273859,
+        "f1-score": 0.8377457404980341,
+        "support": 1928.0
+      },
+      "Real (1)": {
+        "precision": 0.8278560250391236,
+        "recall": 0.8459488272921108,
+        "f1-score": 0.8368046401265489,
+        "support": 1876.0
+      },
+      "accuracy": 0.8372765509989485,
+      "macro avg": {
+        "precision": 0.8373514359429852,
+        "recall": 0.8373935007829849,
+        "f1-score": 0.8372751903122915,
+        "support": 3804.0
+      },
+      "weighted avg": {
+        "precision": 0.8374812365126489,
+        "recall": 0.8372765509989485,
+        "f1-score": 0.8372816226492154,
+        "support": 3804.0
+      }
+    }
+  },
+  "legacy_v1_comparison": {
+    "v1_raw_model_against_fakeddit_labels": {
+      "n_samples": 3804,
+      "accuracy": 0.805205047318612,
+      "balanced_accuracy": 0.8041227251413354,
+      "macro_f1": 0.803608321656723,
+      "precision_fake": 0.7674628210905814,
+      "recall_fake": 0.883298755186722,
+      "f1_fake": 0.8213166144200627,
+      "precision_real": 0.8580441640378549,
+      "recall_real": 0.7249466950959488,
+      "f1_real": 0.7859000288933834,
+      "roc_auc": 0.905077457997505,
+      "pr_auc_fake": 0.9165461659211283,
+      "pr_auc_real": 0.8872086938677104,
+      "brier_score": 0.1603523627542139,
+      "ece": 0.14410146787276903,
+      "calibration_bins": [
+        {
+          "bin_low": 0.0,
+          "bin_high": 0.1,
+          "count": 1256,
+          "mean_pred_prob": 0.0126,
+          "empirical_freq": 0.1019
+        },
+        {
+          "bin_low": 0.1,
+          "bin_high": 0.2,
+          "count": 125,
+          "mean_pred_prob": 0.1472,
+          "empirical_freq": 0.216
+        },
+        {
+          "bin_low": 0.2,
+          "bin_high": 0.3,
+          "count": 80,
+          "mean_pred_prob": 0.2473,
+          "empirical_freq": 0.3375
+        },
+        {
+          "bin_low": 0.3,
+          "bin_high": 0.4,
+          "count": 64,
+          "mean_pred_prob": 0.3463,
+          "empirical_freq": 0.3594
+        },
+        {
+          "bin_low": 0.4,
+          "bin_high": 0.5,
+          "count": 60,
+          "mean_pred_prob": 0.4521,
+          "empirical_freq": 0.3333
+        },
+        {
+          "bin_low": 0.5,
+          "bin_high": 0.6,
+          "count": 56,
+          "mean_pred_prob": 0.5591,
+          "empirical_freq": 0.3571
+        },
+        {
+          "bin_low": 0.6,
+          "bin_high": 0.7,
+          "count": 75,
+          "mean_pred_prob": 0.6477,
+          "empirical_freq": 0.2933
+        },
+        {
+          "bin_low": 0.7,
+          "bin_high": 0.8,
+          "count": 87,
+          "mean_pred_prob": 0.754,
+          "empirical_freq": 0.3563
+        },
+        {
+          "bin_low": 0.8,
+          "bin_high": 0.9,
+          "count": 111,
+          "mean_pred_prob": 0.8528,
+          "empirical_freq": 0.4414
+        },
+        {
+          "bin_low": 0.9,
+          "bin_high": 1.0,
+          "count": 1890,
+          "mean_pred_prob": 0.9921,
+          "empirical_freq": 0.8365
+        }
+      ],
+      "uncertain_rate": 0.04863301787592009,
+      "confident_accuracy": 0.8217739707101409,
+      "confusion_matrix_labels": [
+        "Fake (0)",
+        "Real (1)"
+      ],
+      "confusion_matrix": [
+        [
+          1703,
+          225
+        ],
+        [
+          516,
+          1360
+        ]
+      ],
+      "classification_report": {
+        "Fake (0)": {
+          "precision": 0.7674628210905814,
+          "recall": 0.883298755186722,
+          "f1-score": 0.8213166144200627,
+          "support": 1928.0
+        },
+        "Real (1)": {
+          "precision": 0.8580441640378549,
+          "recall": 0.7249466950959488,
+          "f1-score": 0.7859000288933834,
+          "support": 1876.0
+        },
+        "accuracy": 0.805205047318612,
+        "macro avg": {
+          "precision": 0.8127534925642181,
+          "recall": 0.8041227251413354,
+          "f1-score": 0.803608321656723,
+          "support": 3804.0
+        },
+        "weighted avg": {
+          "precision": 0.8121343771812978,
+          "recall": 0.805205047318612,
+          "f1-score": 0.8038503908532776,
+          "support": 3804.0
+        }
+      }
+    },
+    "v1_as_displayed_in_buggy_app": {
+      "n_samples": 3804,
+      "accuracy": 0.19479495268138802,
+      "balanced_accuracy": 0.19587727485866457,
+      "macro_f1": 0.19005514838136528,
+      "precision_fake": 0.14195583596214512,
+      "recall_fake": 0.11670124481327801,
+      "f1_fake": 0.12809564474807855,
+      "precision_real": 0.23253717890941866,
+      "recall_real": 0.27505330490405117,
+      "f1_real": 0.252014652014652,
+      "roc_auc": 0.09491908603101859,
+      "pr_auc_fake": 0.3233159203423328,
+      "pr_auc_real": 0.3137875411463672,
+      "brier_score": 0.7610470517412318,
+      "ece": 0.7555562865940821,
+      "calibration_bins": [
+        {
+          "bin_low": 0.0,
+          "bin_high": 0.1,
+          "count": 1890,
+          "mean_pred_prob": 0.0079,
+          "empirical_freq": 0.8365
+        },
+        {
+          "bin_low": 0.1,
+          "bin_high": 0.2,
+          "count": 111,
+          "mean_pred_prob": 0.1472,
+          "empirical_freq": 0.4414
+        },
+        {
+          "bin_low": 0.2,
+          "bin_high": 0.3,
+          "count": 87,
+          "mean_pred_prob": 0.246,
+          "empirical_freq": 0.3563
+        },
+        {
+          "bin_low": 0.3,
+          "bin_high": 0.4,
+          "count": 75,
+          "mean_pred_prob": 0.3523,
+          "empirical_freq": 0.2933
+        },
+        {
+          "bin_low": 0.4,
+          "bin_high": 0.5,
+          "count": 56,
+          "mean_pred_prob": 0.4409,
+          "empirical_freq": 0.3571
+        },
+        {
+          "bin_low": 0.5,
+          "bin_high": 0.6,
+          "count": 60,
+          "mean_pred_prob": 0.5479,
+          "empirical_freq": 0.3333
+        },
+        {
+          "bin_low": 0.6,
+          "bin_high": 0.7,
+          "count": 64,
+          "mean_pred_prob": 0.6537,
+          "empirical_freq": 0.3594
+        },
+        {
+          "bin_low": 0.7,
+          "bin_high": 0.8,
+          "count": 80,
+          "mean_pred_prob": 0.7527,
+          "empirical_freq": 0.3375
+        },
+        {
+          "bin_low": 0.8,
+          "bin_high": 0.9,
+          "count": 125,
+          "mean_pred_prob": 0.8528,
+          "empirical_freq": 0.216
+        },
+        {
+          "bin_low": 0.9,
+          "bin_high": 1.0,
+          "count": 1256,
+          "mean_pred_prob": 0.9874,
+          "empirical_freq": 0.1019
+        }
+      ],
+      "uncertain_rate": 0.04863301787592009,
+      "confident_accuracy": 0.1782260292898591,
+      "confusion_matrix_labels": [
+        "Fake (0)",
+        "Real (1)"
+      ],
+      "confusion_matrix": [
+        [
+          225,
+          1703
+        ],
+        [
+          1360,
+          516
+        ]
+      ],
+      "classification_report": {
+        "Fake (0)": {
+          "precision": 0.14195583596214512,
+          "recall": 0.11670124481327801,
+          "f1-score": 0.12809564474807855,
+          "support": 1928.0
+        },
+        "Real (1)": {
+          "precision": 0.23253717890941866,
+          "recall": 0.27505330490405117,
+          "f1-score": 0.252014652014652,
+          "support": 1876.0
+        },
+        "accuracy": 0.19479495268138802,
+        "macro avg": {
+          "precision": 0.1872465074357819,
+          "recall": 0.19587727485866457,
+          "f1-score": 0.19005514838136528,
+          "support": 3804.0
+        },
+        "weighted avg": {
+          "precision": 0.18662739205286152,
+          "recall": 0.19479495268138802,
+          "f1-score": 0.1892081730425296,
+          "support": 3804.0
+        }
+      }
+    }
+  },
+  "raw_title_vs_clean_title": {
+    "samples": 400,
+    "clean_title_accuracy": 0.8875,
+    "clean_title_macro_f1": 0.8869,
+    "raw_title_accuracy": 0.8575,
+    "raw_title_macro_f1": 0.8574
+  },
+  "error_analysis": {
+    "total": 3804,
+    "false_positives_real_as_fake": 205,
+    "false_negatives_fake_as_real": 219,
+    "subgroups": {
+      "by_text_length": {
+        "15+ words": {
+          "count": 355,
+          "accuracy": 0.8648,
+          "fp_real_as_fake": 24,
+          "fn_fake_as_real": 24,
+          "mean_confidence": 0.8665
+        },
+        "5-8 words": {
+          "count": 1195,
+          "accuracy": 0.8845,
+          "fp_real_as_fake": 60,
+          "fn_fake_as_real": 78,
+          "mean_confidence": 0.8657
+        },
+        "9-14 words": {
+          "count": 1019,
+          "accuracy": 0.8852,
+          "fp_real_as_fake": 49,
+          "fn_fake_as_real": 68,
+          "mean_confidence": 0.8705
+        },
+        "<=4 words": {
+          "count": 1235,
+          "accuracy": 0.902,
+          "fp_real_as_fake": 72,
+          "fn_fake_as_real": 49,
+          "mean_confidence": 0.899
+        }
+      },
+      "by_domain_category": {
+        "Image Hosting": {
+          "count": 1919,
+          "accuracy": 0.8567,
+          "fp_real_as_fake": 137,
+          "fn_fake_as_real": 138,
+          "mean_confidence": 0.8559
+        },
+        "News Publisher": {
+          "count": 151,
+          "accuracy": 0.9007,
+          "fp_real_as_fake": 13,
+          "fn_fake_as_real": 2,
+          "mean_confidence": 0.8849
+        },
+        "Unknown": {
+          "count": 993,
+          "accuracy": 0.9718,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 28,
+          "mean_confidence": 0.9379
+        },
+        "other": {
+          "count": 741,
+          "accuracy": 0.857,
+          "fp_real_as_fake": 55,
+          "fn_fake_as_real": 51,
+          "mean_confidence": 0.8528
+        }
+      },
+      "by_missing_domain": {
+        "False": {
+          "count": 2811,
+          "accuracy": 0.8591,
+          "fp_real_as_fake": 205,
+          "fn_fake_as_real": 191,
+          "mean_confidence": 0.8566
+        },
+        "True": {
+          "count": 993,
+          "accuracy": 0.9718,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 28,
+          "mean_confidence": 0.9379
+        }
+      },
+      "by_confidence_bin": {
+        "0.50-0.65 (Uncertain)": {
+          "count": 375,
+          "accuracy": 0.5813,
+          "fp_real_as_fake": 77,
+          "fn_fake_as_real": 80,
+          "mean_confidence": 0.5765
+        },
+        "0.65-0.80": {
+          "count": 474,
+          "accuracy": 0.7764,
+          "fp_real_as_fake": 48,
+          "fn_fake_as_real": 58,
+          "mean_confidence": 0.7317
+        },
+        "0.80-0.95": {
+          "count": 1321,
+          "accuracy": 0.8948,
+          "fp_real_as_fake": 71,
+          "fn_fake_as_real": 68,
+          "mean_confidence": 0.8915
+        },
+        "0.95-1.00": {
+          "count": 1634,
+          "accuracy": 0.9865,
+          "fp_real_as_fake": 9,
+          "fn_fake_as_real": 13,
+          "mean_confidence": 0.9783
+        }
+      },
+      "by_subreddit": {
+        "confusing_perspective": {
+          "count": 43,
+          "accuracy": 0.6047,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 17,
+          "mean_confidence": 0.7564
+        },
+        "fakealbumcovers": {
+          "count": 107,
+          "accuracy": 0.9533,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 5,
+          "mean_confidence": 0.8982
+        },
+        "fakehistoryporn": {
+          "count": 186,
+          "accuracy": 0.9086,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 17,
+          "mean_confidence": 0.8835
+        },
+        "mildlyinteresting": {
+          "count": 668,
+          "accuracy": 0.8862,
+          "fp_real_as_fake": 76,
+          "fn_fake_as_real": 0,
+          "mean_confidence": 0.8828
+        },
+        "misleadingthumbnails": {
+          "count": 89,
+          "accuracy": 0.6404,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 32,
+          "mean_confidence": 0.777
+        },
+        "neutralnews": {
+          "count": 67,
+          "accuracy": 0.9701,
+          "fp_real_as_fake": 2,
+          "fn_fake_as_real": 0,
+          "mean_confidence": 0.8689
+        },
+        "nottheonion": {
+          "count": 293,
+          "accuracy": 0.9078,
+          "fp_real_as_fake": 27,
+          "fn_fake_as_real": 0,
+          "mean_confidence": 0.8653
+        },
+        "pareidolia": {
+          "count": 252,
+          "accuracy": 0.8095,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 48,
+          "mean_confidence": 0.8272
+        },
+        "photoshopbattles": {
+          "count": 489,
+          "accuracy": 0.8753,
+          "fp_real_as_fake": 61,
+          "fn_fake_as_real": 0,
+          "mean_confidence": 0.8454
+        },
+        "pic": {
+          "count": 42,
+          "accuracy": 0.7619,
+          "fp_real_as_fake": 10,
+          "fn_fake_as_real": 0,
+          "mean_confidence": 0.8017
+        },
+        "propagandaposters": {
+          "count": 77,
+          "accuracy": 0.8961,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 8,
+          "mean_confidence": 0.8706
+        },
+        "psbattle_artwork": {
+          "count": 993,
+          "accuracy": 0.9718,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 28,
+          "mean_confidence": 0.9379
+        },
+        "satire": {
+          "count": 25,
+          "accuracy": 0.48,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 13,
+          "mean_confidence": 0.7783
+        },
+        "savedyouaclick": {
+          "count": 46,
+          "accuracy": 0.7826,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 10,
+          "mean_confidence": 0.7588
+        },
+        "subredditsimulator": {
+          "count": 69,
+          "accuracy": 0.6812,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 22,
+          "mean_confidence": 0.795
+        },
+        "theonion": {
+          "count": 39,
+          "accuracy": 0.5641,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 17,
+          "mean_confidence": 0.7652
+        },
+        "upliftingnews": {
+          "count": 218,
+          "accuracy": 0.9358,
+          "fp_real_as_fake": 14,
+          "fn_fake_as_real": 0,
+          "mean_confidence": 0.906
+        },
+        "usanews": {
+          "count": 48,
+          "accuracy": 0.7917,
+          "fp_real_as_fake": 10,
+          "fn_fake_as_real": 0,
+          "mean_confidence": 0.8271
+        },
+        "usnews": {
+          "count": 51,
+          "accuracy": 0.902,
+          "fp_real_as_fake": 5,
+          "fn_fake_as_real": 0,
+          "mean_confidence": 0.8652
+        },
+        "waterfordwhispersnews": {
+          "count": 2,
+          "accuracy": 0.0,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 2,
+          "mean_confidence": 0.7354
+        }
+      },
+      "by_clip_similarity": {
+        "High sim": {
+          "count": 1268,
+          "accuracy": 0.892,
+          "fp_real_as_fake": 70,
+          "fn_fake_as_real": 67,
+          "mean_confidence": 0.8768
+        },
+        "Low sim": {
+          "count": 1268,
+          "accuracy": 0.9014,
+          "fp_real_as_fake": 58,
+          "fn_fake_as_real": 67,
+          "mean_confidence": 0.8984
+        },
+        "Mid sim": {
+          "count": 1268,
+          "accuracy": 0.8722,
+          "fp_real_as_fake": 77,
+          "fn_fake_as_real": 85,
+          "mean_confidence": 0.8583
+        }
+      }
+    },
+    "top_false_positives": [
+      {
+        "id": "v3bzd",
+        "clean_title": "bending it",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.9790616631507874,
+        "subreddit": "photoshopbattles"
+      },
+      {
+        "id": "1x8ej4",
+        "clean_title": "statistically proven to have the shittiest movies",
+        "domain_category": "other",
+        "prob_fake": 0.9787600040435791,
+        "subreddit": "nottheonion"
+      },
+      {
+        "id": "170zdk",
+        "clean_title": "antiabortion poster",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.9785622358322144,
+        "subreddit": "photoshopbattles"
+      },
+      {
+        "id": "75qbs",
+        "clean_title": "ftw",
+        "domain_category": "other",
+        "prob_fake": 0.9741342663764954,
+        "subreddit": "pic"
+      },
+      {
+        "id": "5netd1",
+        "clean_title": "meena tills a mon calamari from star wars episode iii revenge of the sith",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.9730671644210815,
+        "subreddit": "photoshopbattles"
+      },
+      {
+        "id": "adkces",
+        "clean_title": "hear you like sand collections",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.9729641079902649,
+        "subreddit": "mildlyinteresting"
+      },
+      {
+        "id": "bd3g1i",
+        "clean_title": "lb steak",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.9715428948402405,
+        "subreddit": "photoshopbattles"
+      },
+      {
+        "id": "d60kfx",
+        "clean_title": "someone caption this",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.9626559019088745,
+        "subreddit": "mildlyinteresting"
+      },
+      {
+        "id": "czn3fj",
+        "clean_title": "chunky cheez it",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.9540522694587708,
+        "subreddit": "mildlyinteresting"
+      },
+      {
+        "id": "buo48t",
+        "clean_title": "operation operation",
+        "domain_category": "other",
+        "prob_fake": 0.9487259387969971,
+        "subreddit": "photoshopbattles"
+      }
+    ],
+    "top_false_negatives": [
+      {
+        "id": "6nrwno",
+        "clean_title": "a bus flipped in mexico are different sizes and have different shades of poptart on them",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.010285675525665283,
+        "subreddit": "subredditsimulator"
+      },
+      {
+        "id": "8stg3t",
+        "clean_title": "this eggplant",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.014995098114013672,
+        "subreddit": "pareidolia"
+      },
+      {
+        "id": "capjpi",
+        "clean_title": "this tiptoeing monkey",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.01789647340774536,
+        "subreddit": "confusing_perspective"
+      },
+      {
+        "id": "bc4htw",
+        "clean_title": "ecuadorian embassy runs ad seeking no drama tenant for newly vacant room",
+        "domain_category": "other",
+        "prob_fake": 0.01854681968688965,
+        "subreddit": "theonion"
+      },
+      {
+        "id": "54vveh",
+        "clean_title": "packers kick returner finds loophole in nfl rulebook",
+        "domain_category": "other",
+        "prob_fake": 0.023421645164489746,
+        "subreddit": "savedyouaclick"
+      },
+      {
+        "id": "3st9k1",
+        "clean_title": "man searching for part of chicken tender thin enough to fit into plastic dipping sauce cup",
+        "domain_category": "other",
+        "prob_fake": 0.025518476963043213,
+        "subreddit": "theonion"
+      },
+      {
+        "id": "ddarz7",
+        "clean_title": "incredible devotion this tibetan monk remembers to do his meditation app almost days a week",
+        "domain_category": "other",
+        "prob_fake": 0.029132843017578125,
+        "subreddit": "theonion"
+      },
+      {
+        "id": "2ipbsf",
+        "clean_title": "this usb charging center is displeased",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.02980273962020874,
+        "subreddit": "pareidolia"
+      },
+      {
+        "id": "c2kbqd",
+        "clean_title": "my english teacher gave us these today",
+        "domain_category": "other",
+        "prob_fake": 0.033541202545166016,
+        "subreddit": "subredditsimulator"
+      },
+      {
+        "id": "9fhh60",
+        "clean_title": "man going to restroom deputizes friend to order him another beer",
+        "domain_category": "other",
+        "prob_fake": 0.03939688205718994,
+        "subreddit": "theonion"
+      }
+    ]
+  },
+  "shap_validation": {
+    "samples_checked": 50,
+    "max_additivity_error_logits": 9.903292874646752e-07,
+    "mean_abs_modality_contribution": {
+      "Text": 1.940865,
+      "Image": 0.980556,
+      "Image-Text Similarity": 0.351759
+    }
+  }
+}

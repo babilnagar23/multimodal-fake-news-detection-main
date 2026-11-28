@@ -1,0 +1,70 @@
+{
+  "base_model": "roberta-base",
+  "output_dir": "C:\\projects\\multimodal-fake-news-detection-main\\models\\roberta_fake_news",
+  "max_length": 128,
+  "epochs": 1,
+  "batch_size": 32,
+  "learning_rate": 1.1e-05,
+  "train_samples": 21525,
+  "val_samples": 10000,
+  "best_selection_score": 0.8311394972655619,
+  "training_minutes": 27.74,
+  "history": [
+    {
+      "loss": 0.4458395250082016,
+      "accuracy": 0.813,
+      "macro_f1": 0.8128940156862453,
+      "f1_fake": 0.8084408932595779,
+      "f1_real": 0.8173471381129127,
+      "roc_auc": 0.88343428,
+      "epoch": 0,
+      "train_loss": null,
+      "extra_val": {
+        "real_news_val": {
+          "loss": 0.3054811662273184,
+          "accuracy": 0.8652028904947193,
+          "macro_f1": 0.8650239630557214,
+          "f1_fake": 0.8601096048456879,
+          "f1_real": 0.8699383212657549,
+          "roc_auc": 0.9432517612161662
+        },
+        "fakeddit_news_sub": {
+          "loss": 0.48024778906689136,
+          "accuracy": 0.804186046511628,
+          "macro_f1": 0.7633626322890859,
+          "f1_fake": 0.6650755767700876,
+          "f1_real": 0.8616496878080842,
+          "roc_auc": 0.9036673501545424
+        }
+      }
+    },
+    {
+      "loss": 0.4714707344532013,
+      "accuracy": 0.8102,
+      "macro_f1": 0.8096693887086175,
+      "f1_fake": 0.7996199324324325,
+      "f1_real": 0.8197188449848024,
+      "roc_auc": 0.8871784,
+      "epoch": 1,
+      "train_loss": 0.2840700247373437,
+      "extra_val": {
+        "real_news_val": {
+          "loss": 0.3231553593013703,
+          "accuracy": 0.857976653696498,
+          "macro_f1": 0.8573258718098049,
+          "f1_fake": 0.8476900149031297,
+          "f1_real": 0.86696172871648,
+          "roc_auc": 0.9475241008527994
+        },
+        "fakeddit_news_sub": {
+          "loss": 0.4864511262538821,
+          "accuracy": 0.8232558139534883,
+          "macro_f1": 0.7780856149500217,
+          "f1_fake": 0.6779661016949152,
+          "f1_real": 0.8782051282051282,
+          "roc_auc": 0.9013113371447041
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+id,status,image_path,label,domain_category,error
+2gxbv2,failed_http,,1,Image Hosting,HTTP 404
+6taq7t,failed_http,,0,Image Hosting,HTTP 404
+5btk8g,failed_http,,1,other,HTTP 404
+c6albb,failed_http,,1,Image Hosting,HTTP 404
+ce07yp,failed_http,,0,Image Hosting,HTTP 404
+9hsc4b,failed_http,,0,Image Hosting,HTTP 404
+6hbecf,failed_http,,1,Image Hosting,HTTP 404
+c5nsuo,failed_http,,0,Image Hosting,HTTP 404
+ct9cl1,failed_http,,1,Image Hosting,HTTP 404
+85r7lo,failed_http,,0,Image Hosting,HTTP 404
+4gu427,failed_http,,1,other,HTTP 404
+bqwmqv,failed_http,,0,Image Hosting,HTTP 404
+9jxhso,failed_http,,1,Image Hosting,HTTP 404
+b8ymq6,failed_http,,0,Image Hosting,HTTP 404
+37bn4x,failed_http,,1,other,HTTP 404
+bofwmw,failed_http,,1,Image Hosting,HTTP 404
+5rkury,failed_http,,1,other,HTTP 404
+6vlxn0,failed_http,,1,other,HTTP 404
+atplzv,failed_http,,1,Image Hosting,HTTP 404
+crqxw6,failed_http,,1,Image Hosting,HTTP 404
+cxnzgr,failed_http,,1,Image Hosting,HTTP 404
+35b6k3,failed_http,,1,Image Hosting,HTTP 404
+cki4cj,failed_http,,1,Image Hosting,HTTP 404
+ccz243,failed_http,,0,Image Hosting,HTTP 404
+9ed0ze,failed_http,,0,Image Hosting,HTTP 404
+d62wvv,failed_http,,1,Image Hosting,HTTP 404
+8mejri,failed_http,,0,Image Hosting,HTTP 404
+8oulze,failed_http,,0,Image Hosting,HTTP 404
+dcwa1s,failed_http,,1,Image Hosting,HTTP 404
+96jz9j,failed_http,,0,Image Hosting,HTTP 404
+bs73bt,failed_http,,1,Image Hosting,HTTP 404
+b792f1,failed_http,,1,Image Hosting,HTTP 404
+bvd8z4,failed_http,,1,Image Hosting,HTTP 404
+cx1rxg,failed_http,,1,Image Hosting,HTTP 404
+c0mmu2,failed_http,,1,Image Hosting,HTTP 404
+byvz6s,failed_http,,0,Image Hosting,HTTP 404
+be1bpk,failed_http,,1,Image Hosting,HTTP 404
+1bvuui,failed_http,,0,Image Hosting,HTTP 404
+bcm875,failed_http,,1,Image Hosting,HTTP 404
+9c570h,failed_http,,1,Image Hosting,HTTP 404
+6ameit,failed_http,,0,Image Hosting,HTTP 404
+9gxkr1,failed_http,,1,Image Hosting,HTTP 404
+9ijwm6,failed_http,,0,Image Hosting,HTTP 404
+dk9g3k,failed_http,,1,Image Hosting,HTTP 404
+az9wuk,failed_http,,1,Image Hosting,HTTP 404
+8fxwj4,failed_http,,0,Image Hosting,HTTP 404
+1nna1p,failed_http,,1,other,HTTP 404
+95yg4q,failed_http,,0,Image Hosting,HTTP 404
+588ob0,failed_http,,0,Image Hosting,HTTP 404
+ctevpb,failed_http,,1,Image Hosting,HTTP 404
+7y5te5,failed_http,,0,Image Hosting,HTTP 404
+cf36ek,failed_http,,1,Image Hosting,HTTP 404
+cfkt4w,failed_http,,1,Image Hosting,HTTP 404
+csczdx,failed_http,,0,Image Hosting,HTTP 404
+3ilxpm,failed_http,,1,other,HTTP 404
+3ea1gj,failed_http,,0,Image Hosting,HTTP 404
+6n62fk,failed_http,,1,Image Hosting,HTTP 404
+bfvdem,failed_http,,1,Image Hosting,HTTP 404
+3m3dja,failed_http,,1,Image Hosting,HTTP 404
+1oe4a3,failed_http,,1,other,HTTP 404
+2k9su5,failed_http,,0,Image Hosting,HTTP 404
+7v59ew,failed_http,,0,Image Hosting,HTTP 404
+29tgxy,failed_http,,1,News Publisher,HTTP 404
+cbwfc24,failed_network,,0,Unknown,"HTTPConnectionPool(host='www.whoateallthepies.tv', port=80): Max retries exceeded with url: /wp-content/gallery/phil-jones-face/pa-11987575.jpg (Caused by NameResolutionError(""HTTPConnection(host='www"
+3svns1,failed_http,,1,News Publisher,HTTP 404
+ezlkrlu,failed_http,,0,Unknown,HTTP 404
+6lcl3c,failed_http,,1,Image Hosting,HTTP 404
+73tgkm,failed_http,,0,Image Hosting,HTTP 404
+cmgovn,failed_http,,1,Image Hosting,HTTP 404
+bvbl5s,failed_http,,1,Image Hosting,HTTP 404
+ce963v,failed_http,,0,Image Hosting,HTTP 404
+cfeoqr,failed_http,,1,Image Hosting,HTTP 404
+b73wva,failed_http,,1,Image Hosting,HTTP 404
+bgs7t1,failed_http,,1,Image Hosting,HTTP 404
+cl6mm7,failed_http,,1,Image Hosting,HTTP 404
+bhule2,failed_http,,1,Image Hosting,HTTP 404
+6ue2np,failed_http,,0,Image Hosting,HTTP 404
+90nvi7,failed_http,,0,Image Hosting,HTTP 404
+11c5re,failed_http,,1,other,HTTP 404
+b1zgi4,failed_http,,0,Image Hosting,HTTP 404
+c12f25,failed_http,,0,Image Hosting,HTTP 404
+cy4eaw,failed_http,,1,Image Hosting,HTTP 404
+d6ei8j,failed_http,,1,Image Hosting,HTTP 404
+1m1imu,failed_http,,1,News Publisher,HTTP 404
+bisc0l,failed_http,,1,Image Hosting,HTTP 404
+9czqsn,failed_http,,1,Image Hosting,HTTP 404
+1k97dm,failed_http,,1,News Publisher,HTTP 404
+c66z7c,failed_http,,1,Image Hosting,HTTP 404
+9gts94,failed_http,,0,Image Hosting,HTTP 404
+bur7q5,failed_http,,0,Image Hosting,HTTP 404
+damn0p,failed_http,,1,Image Hosting,HTTP 404
+60x8hl,failed_http,,0,Image Hosting,HTTP 404
+cqzuhr,failed_http,,1,Image Hosting,HTTP 404
+c9fokc,failed_http,,1,Image Hosting,HTTP 404
+19yx37,failed_http,,1,Image Hosting,HTTP 404
+djbh2s,failed_http,,1,Image Hosting,HTTP 404
+7srbq2,failed_http,,0,Image Hosting,HTTP 404
+7rvn0f,failed_http,,0,Image Hosting,HTTP 404
+b1snvo,failed_http,,0,Image Hosting,HTTP 404
+4121vt,failed_http,,1,Image Hosting,HTTP 404
+93g7x5,failed_http,,0,Image Hosting,HTTP 404
+cmiogc,failed_http,,1,Image Hosting,HTTP 404
+9fsanq,failed_http,,1,Image Hosting,HTTP 404
+8p19rc,failed_http,,0,Image Hosting,HTTP 404
+b5cnuc,failed_http,,0,Image Hosting,HTTP 404
+505q1l,failed_http,,0,Image Hosting,HTTP 404
+dxd6umh,failed_network,,0,Unknown,"HTTPSConnectionPool(host='cdn.extra.ie', port=443): Max retries exceeded with url: /wp-content/uploads/2018/04/11102130/zuck-feat1-696x406.jpg (Caused by SSLError(SSLCertVerificationError(1, ""[SSL: CE"
+awh0do,failed_http,,1,Image Hosting,HTTP 404
+cq2k2m,failed_http,,1,Image Hosting,HTTP 404
+bsxzv8,failed_http,,1,Image Hosting,HTTP 404
+bl1bul,failed_http,,1,Image Hosting,HTTP 404
+bp0mqx,failed_http,,0,Image Hosting,HTTP 404
+axqkmh,failed_http,,1,Image Hosting,HTTP 404
+5cjdhy,failed_http,,0,Image Hosting,HTTP 404
+84xvd8,failed_http,,0,Image Hosting,HTTP 404
+cvp53f,failed_http,,0,Image Hosting,HTTP 404
+civtwi,failed_http,,1,Image Hosting,HTTP 404
+85pz5,failed_http,,1,other,HTTP 404
+cg6lsx,failed_http,,1,Image Hosting,HTTP 404
+849j46,failed_http,,0,Image Hosting,HTTP 404
+c1u61v,failed_http,,1,Image Hosting,HTTP 404
+bp5b1n,failed_http,,1,Image Hosting,HTTP 404
+crk3yi,failed_http,,1,Image Hosting,HTTP 404
+d8myjw,failed_http,,1,Image Hosting,HTTP 404
+bwpc3p,failed_http,,0,Image Hosting,HTTP 404
+5nhmsz,failed_http,,0,Image Hosting,HTTP 404
+zriq0,failed_http,,0,other,HTTP 404
+c3dokn,failed_http,,0,Image Hosting,HTTP 404
+dlrseu,failed_http,,1,Image Hosting,HTTP 404
+2a81yw,failed_http,,1,Image Hosting,HTTP 404
+5gazoe,failed_http,,0,Image Hosting,HTTP 404
+b74rhw,failed_http,,1,Image Hosting,HTTP 404
+bggghr,failed_http,,1,Image Hosting,HTTP 404
+cxkgg0,failed_http,,1,Image Hosting,HTTP 404
+8hnigi,failed_http,,0,Image Hosting,HTTP 404
+ce9fnk,failed_http,,1,Image Hosting,HTTP 404
+befu1m,failed_http,,1,Image Hosting,HTTP 404
+b14ge8,failed_http,,1,Image Hosting,HTTP 404
+7a0nc1,failed_http,,0,Image Hosting,HTTP 404
+6sv1mm,failed_http,,0,Image Hosting,HTTP 404
+bfxbw6,failed_http,,1,Image Hosting,HTTP 404
+dltfld,failed_http,,1,Image Hosting,HTTP 404
+ce8ql8,failed_http,,1,Image Hosting,HTTP 404
+bi8d9a,failed_http,,1,Image Hosting,HTTP 404
+1diqkg,failed_http,,0,Image Hosting,HTTP 404
+5y6ie0,failed_http,,0,Image Hosting,HTTP 404
+4qr9q2,failed_http,,1,Image Hosting,HTTP 404
+8pygq6,failed_http,,0,Image Hosting,HTTP 404
+cevah4,failed_http,,1,Image Hosting,HTTP 404
+2vv0k1,failed_http,,0,Image Hosting,HTTP 404
+bywzgf,failed_http,,0,Image Hosting,HTTP 404
+de41ya,failed_http,,1,Image Hosting,HTTP 404
+cgdp1f,failed_http,,1,Image Hosting,HTTP 404
+at2tea,failed_http,,1,Image Hosting,HTTP 404
+b06vhk,failed_http,,1,Image Hosting,HTTP 404
+7i36f2,failed_http,,0,Image Hosting,HTTP 404
+bdqyeo,failed_http,,1,Image Hosting,HTTP 404
+dg4rqj,failed_http,,1,Image Hosting,HTTP 404
+dgvonhb,failed_network,,0,Unknown,"HTTPSConnectionPool(host='i.gyazo.com', port=443): Max retries exceeded with url: /b5da62c25f9dc02094e4e2775c332f0e.jpg (Caused by ResponseError('too many 503 error responses'))"
+33m2u8,failed_http,,1,Image Hosting,HTTP 404
+b11xw0,failed_http,,1,Image Hosting,HTTP 404
+b3jqlu,failed_http,,1,Image Hosting,HTTP 404
+buwill,failed_http,,1,Image Hosting,HTTP 404
+av1jkx,failed_http,,1,Image Hosting,HTTP 404
+bbcg7m,failed_http,,1,Image Hosting,HTTP 404
+avvelx,failed_http,,1,Image Hosting,HTTP 404
+9i4vzb,failed_http,,1,Image Hosting,HTTP 404
+ekgnbrl,failed_http,,0,Unknown,HTTP 404
+8qehyh,failed_http,,0,Image Hosting,HTTP 404
+bvw394,failed_http,,1,Image Hosting,HTTP 404
+1an921,failed_http,,1,News Publisher,HTTP 404
+d3viw0,failed_http,,1,Image Hosting,HTTP 404
+9c97om,failed_http,,0,Image Hosting,HTTP 404
+2ztwx0,failed_http,,1,Image Hosting,HTTP 404
+b7frs0,failed_http,,1,Image Hosting,HTTP 404
+c8sixa,failed_http,,1,Image Hosting,HTTP 404
+68lsat,failed_http,,0,Image Hosting,HTTP 404
+d58jpq,failed_http,,1,Image Hosting,HTTP 404
+cirfr1,failed_http,,0,Image Hosting,HTTP 404
+d2i0eq,failed_http,,1,Image Hosting,HTTP 404
+9evt5g,failed_http,,1,Image Hosting,HTTP 404
+2z4che,failed_http,,1,other,HTTP 404
+crqlov,failed_http,,1,Image Hosting,HTTP 404
+bq5s69,failed_http,,1,Image Hosting,HTTP 404
+8kr4cn,failed_http,,0,Image Hosting,HTTP 404
+cnq0it,failed_http,,1,Image Hosting,HTTP 404
+2x2dlk,failed_http,,1,News Publisher,HTTP 404
+8i19v6,failed_http,,0,Image Hosting,HTTP 404
+8mkcr4,failed_http,,0,Image Hosting,HTTP 404
+cugls7,failed_http,,0,Image Hosting,HTTP 404
+2upcls,failed_http,,1,other,HTTP 404
+8z1wya,failed_http,,0,Image Hosting,HTTP 404
+d72n5h,failed_http,,1,Image Hosting,HTTP 404
+5cthgm,failed_http,,0,Image Hosting,HTTP 404
+82z9f7,failed_http,,0,Image Hosting,HTTP 404
+396ejb,failed_http,,1,other,HTTP 404

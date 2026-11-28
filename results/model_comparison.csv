@@ -1,0 +1,5 @@
+Model,Accuracy,Macro_F1,ROC_AUC,Brier
+v1_Legacy (as displayed in buggy app.py),0.1948,0.1901,0.0949,0.761
+v1_Legacy (raw Fakeddit labels),0.8052,0.8036,0.9051,0.1604
+v2_Text_Only_Fallback,0.8373,0.8373,0.9061,0.1204
+v2_Production (Model C+Sim: Text + Image + CLIP Sim),0.8885,0.8885,0.952,0.0842

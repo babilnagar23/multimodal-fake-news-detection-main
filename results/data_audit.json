@@ -1,0 +1,129 @@
+{
+  "splits": {
+    "train": {
+      "name": "train",
+      "rows": 20000,
+      "unique_ids": 20000,
+      "duplicate_ids": 0,
+      "label_distribution": {
+        "0": 10000,
+        "1": 10000
+      },
+      "missing_image_urls": 0,
+      "available_image_urls": 20000,
+      "empty_clean_titles": 0,
+      "missing_domain_total": 4976,
+      "missing_domain_by_label": {
+        "0": 4976,
+        "1": 0
+      },
+      "available_domain_by_label": {
+        "0": 5024,
+        "1": 10000
+      },
+      "domain_category_by_label": {
+        "Image Hosting": {
+          "0": 4099,
+          "1": 6366
+        },
+        "News Publisher": {
+          "0": 17,
+          "1": 727
+        },
+        "Unknown": {
+          "0": 4976,
+          "1": 0
+        },
+        "other": {
+          "0": 908,
+          "1": 2907
+        }
+      }
+    },
+    "validation": {
+      "name": "validation",
+      "rows": 10000,
+      "unique_ids": 10000,
+      "duplicate_ids": 0,
+      "label_distribution": {
+        "0": 5000,
+        "1": 5000
+      },
+      "missing_image_urls": 30,
+      "available_image_urls": 9970,
+      "empty_clean_titles": 0,
+      "missing_domain_total": 2519,
+      "missing_domain_by_label": {
+        "0": 2519,
+        "1": 0
+      },
+      "available_domain_by_label": {
+        "0": 2481,
+        "1": 5000
+      },
+      "domain_category_by_label": {
+        "Image Hosting": {
+          "0": 2036,
+          "1": 3199
+        },
+        "News Publisher": {
+          "0": 7,
+          "1": 357
+        },
+        "Unknown": {
+          "0": 2519,
+          "1": 0
+        },
+        "other": {
+          "0": 438,
+          "1": 1444
+        }
+      }
+    },
+    "test": {
+      "name": "test",
+      "rows": 10000,
+      "unique_ids": 10000,
+      "duplicate_ids": 0,
+      "label_distribution": {
+        "0": 5000,
+        "1": 5000
+      },
+      "missing_image_urls": 31,
+      "available_image_urls": 9969,
+      "empty_clean_titles": 0,
+      "missing_domain_total": 2488,
+      "missing_domain_by_label": {
+        "0": 2488,
+        "1": 0
+      },
+      "available_domain_by_label": {
+        "0": 2512,
+        "1": 5000
+      },
+      "domain_category_by_label": {
+        "Image Hosting": {
+          "0": 2079,
+          "1": 3143
+        },
+        "News Publisher": {
+          "0": 6,
+          "1": 357
+        },
+        "Unknown": {
+          "0": 2488,
+          "1": 0
+        },
+        "other": {
+          "0": 427,
+          "1": 1500
+        }
+      }
+    }
+  },
+  "id_overlaps": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  }
+}

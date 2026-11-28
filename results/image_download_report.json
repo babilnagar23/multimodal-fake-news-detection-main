@@ -1,0 +1,170 @@
+{
+  "train": {
+    "split": "train",
+    "original_records": 20000,
+    "records_with_image_url": 20000,
+    "attempted_records": 8000,
+    "successfully_downloaded": 0,
+    "already_cached": 7594,
+    "valid_images_total": 7594,
+    "invalid_images": 3,
+    "failed_downloads": 403,
+    "final_class_distribution": {
+      "0": 3877,
+      "1": 3717
+    },
+    "per_class_download_stats": {
+      "0": {
+        "attempted": 4000,
+        "success": 3877,
+        "failed": 123,
+        "success_rate": 0.9692
+      },
+      "1": {
+        "attempted": 4000,
+        "success": 3717,
+        "failed": 283,
+        "success_rate": 0.9293
+      }
+    },
+    "per_domain_category_download_stats": {
+      "Image Hosting": {
+        "attempted": 4203,
+        "success": 3838,
+        "failed": 365,
+        "success_rate": 0.9132
+      },
+      "News Publisher": {
+        "attempted": 292,
+        "success": 284,
+        "failed": 8,
+        "success_rate": 0.9726
+      },
+      "Unknown": {
+        "attempted": 1990,
+        "success": 1977,
+        "failed": 13,
+        "success_rate": 0.9935
+      },
+      "other": {
+        "attempted": 1515,
+        "success": 1495,
+        "failed": 20,
+        "success_rate": 0.9868
+      }
+    },
+    "manifest_csv": "C:\\projects\\multimodal-fake-news-detection-main\\data\\processed\\multimodal_train.csv"
+  },
+  "validation": {
+    "split": "validation",
+    "original_records": 10000,
+    "records_with_image_url": 9970,
+    "attempted_records": 4000,
+    "successfully_downloaded": 3773,
+    "already_cached": 0,
+    "valid_images_total": 3773,
+    "invalid_images": 0,
+    "failed_downloads": 227,
+    "final_class_distribution": {
+      "0": 1909,
+      "1": 1864
+    },
+    "per_class_download_stats": {
+      "0": {
+        "attempted": 2003,
+        "success": 1909,
+        "failed": 94,
+        "success_rate": 0.9531
+      },
+      "1": {
+        "attempted": 1997,
+        "success": 1864,
+        "failed": 133,
+        "success_rate": 0.9334
+      }
+    },
+    "per_domain_category_download_stats": {
+      "Image Hosting": {
+        "attempted": 2093,
+        "success": 1890,
+        "failed": 203,
+        "success_rate": 0.903
+      },
+      "News Publisher": {
+        "attempted": 146,
+        "success": 143,
+        "failed": 3,
+        "success_rate": 0.9795
+      },
+      "Unknown": {
+        "attempted": 1011,
+        "success": 1000,
+        "failed": 11,
+        "success_rate": 0.9891
+      },
+      "other": {
+        "attempted": 750,
+        "success": 740,
+        "failed": 10,
+        "success_rate": 0.9867
+      }
+    },
+    "manifest_csv": "C:\\projects\\multimodal-fake-news-detection-main\\data\\processed\\multimodal_validation.csv"
+  },
+  "test": {
+    "split": "test",
+    "original_records": 10000,
+    "records_with_image_url": 9969,
+    "attempted_records": 4000,
+    "successfully_downloaded": 3804,
+    "already_cached": 0,
+    "valid_images_total": 3804,
+    "invalid_images": 0,
+    "failed_downloads": 196,
+    "final_class_distribution": {
+      "0": 1928,
+      "1": 1876
+    },
+    "per_class_download_stats": {
+      "0": {
+        "attempted": 2003,
+        "success": 1928,
+        "failed": 75,
+        "success_rate": 0.9626
+      },
+      "1": {
+        "attempted": 1997,
+        "success": 1876,
+        "failed": 121,
+        "success_rate": 0.9394
+      }
+    },
+    "per_domain_category_download_stats": {
+      "Image Hosting": {
+        "attempted": 2090,
+        "success": 1919,
+        "failed": 171,
+        "success_rate": 0.9182
+      },
+      "News Publisher": {
+        "attempted": 157,
+        "success": 151,
+        "failed": 6,
+        "success_rate": 0.9618
+      },
+      "Unknown": {
+        "attempted": 998,
+        "success": 993,
+        "failed": 5,
+        "success_rate": 0.995
+      },
+      "other": {
+        "attempted": 755,
+        "success": 741,
+        "failed": 14,
+        "success_rate": 0.9815
+      }
+    },
+    "manifest_csv": "C:\\projects\\multimodal-fake-news-detection-main\\data\\processed\\multimodal_test.csv"
+  }
+}

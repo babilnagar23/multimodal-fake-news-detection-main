@@ -1,0 +1,14 @@
+# Tested on Python 3.11.15
+torch==2.15.0
+transformers==5.24.1
+scikit-learn==1.9.1
+shap==0.51.0
+numpy==2.4.6
+pandas==3.1.1
+streamlit==1.67.0
+joblib==1.6.0
+pillow==13.0.0
+requests==2.34.2
+sentencepiece==0.2.3
+huggingface-hub==2.5.0
+pytest==9.2.0

@@ -1,0 +1,1897 @@
+{
+  "v3_fakeddit_test_clean": {
+    "n_samples": 3804,
+    "accuracy": 0.889589905362776,
+    "balanced_accuracy": 0.8893608056339524,
+    "macro_f1": 0.8894975044119937,
+    "precision_fake": 0.8796576032225579,
+    "recall_fake": 0.9061203319502075,
+    "f1_fake": 0.8926928972917731,
+    "precision_real": 0.9004400440044005,
+    "recall_real": 0.8726012793176973,
+    "f1_real": 0.8863021115322144,
+    "roc_auc": 0.9549460204903166,
+    "pr_auc_fake": 0.9588576140713573,
+    "pr_auc_real": 0.9505259201997509,
+    "brier_score": 0.08213177097045792,
+    "ece": 0.021565750915043983,
+    "calibration_bins": [
+      {
+        "bin_low": 0.0,
+        "bin_high": 0.1,
+        "count": 1125,
+        "mean_pred_prob": 0.0392,
+        "empirical_freq": 0.04
+      },
+      {
+        "bin_low": 0.1,
+        "bin_high": 0.2,
+        "count": 310,
+        "mean_pred_prob": 0.1429,
+        "empirical_freq": 0.0935
+      },
+      {
+        "bin_low": 0.2,
+        "bin_high": 0.3,
+        "count": 177,
+        "mean_pred_prob": 0.2499,
+        "empirical_freq": 0.2429
+      },
+      {
+        "bin_low": 0.3,
+        "bin_high": 0.4,
+        "count": 97,
+        "mean_pred_prob": 0.3471,
+        "empirical_freq": 0.3093
+      },
+      {
+        "bin_low": 0.4,
+        "bin_high": 0.5,
+        "count": 109,
+        "mean_pred_prob": 0.4511,
+        "empirical_freq": 0.3119
+      },
+      {
+        "bin_low": 0.5,
+        "bin_high": 0.6,
+        "count": 95,
+        "mean_pred_prob": 0.5495,
+        "empirical_freq": 0.3895
+      },
+      {
+        "bin_low": 0.6,
+        "bin_high": 0.7,
+        "count": 112,
+        "mean_pred_prob": 0.6525,
+        "empirical_freq": 0.6696
+      },
+      {
+        "bin_low": 0.7,
+        "bin_high": 0.8,
+        "count": 147,
+        "mean_pred_prob": 0.7489,
+        "empirical_freq": 0.6463
+      },
+      {
+        "bin_low": 0.8,
+        "bin_high": 0.9,
+        "count": 258,
+        "mean_pred_prob": 0.8571,
+        "empirical_freq": 0.814
+      },
+      {
+        "bin_low": 0.9,
+        "bin_high": 1.0,
+        "count": 1374,
+        "mean_pred_prob": 0.9662,
+        "empirical_freq": 0.968
+      }
+    ],
+    "uncertain_rate": 0.08017875920084122,
+    "confident_accuracy": 0.9174049728493855,
+    "confusion_matrix_labels": [
+      "Fake (0)",
+      "Real (1)"
+    ],
+    "confusion_matrix": [
+      [
+        1747,
+        181
+      ],
+      [
+        239,
+        1637
+      ]
+    ],
+    "classification_report": {
+      "Fake (0)": {
+        "precision": 0.8796576032225579,
+        "recall": 0.9061203319502075,
+        "f1-score": 0.8926928972917731,
+        "support": 1928.0
+      },
+      "Real (1)": {
+        "precision": 0.9004400440044005,
+        "recall": 0.8726012793176973,
+        "f1-score": 0.8863021115322144,
+        "support": 1876.0
+      },
+      "accuracy": 0.889589905362776,
+      "macro avg": {
+        "precision": 0.8900488236134791,
+        "recall": 0.8893608056339524,
+        "f1-score": 0.8894975044119937,
+        "support": 3804.0
+      },
+      "weighted avg": {
+        "precision": 0.8899067774882616,
+        "recall": 0.889589905362776,
+        "f1-score": 0.8895411848614544,
+        "support": 3804.0
+      }
+    }
+  },
+  "v3_fakeddit_test_rawtitle": {
+    "n_samples": 3804,
+    "accuracy": 0.8748685594111462,
+    "balanced_accuracy": 0.8740472577834006,
+    "macro_f1": 0.8742159615542251,
+    "precision_fake": 0.8376744186046512,
+    "recall_fake": 0.9341286307053942,
+    "f1_fake": 0.8832761157430112,
+    "precision_real": 0.9232164449818622,
+    "recall_real": 0.8139658848614072,
+    "f1_real": 0.8651558073654391,
+    "roc_auc": 0.9559883414875827,
+    "pr_auc_fake": 0.9588446493080076,
+    "pr_auc_real": 0.9542109548070976,
+    "brier_score": 0.09054407174049203,
+    "ece": 0.06083098838946049,
+    "calibration_bins": [
+      {
+        "bin_low": 0.0,
+        "bin_high": 0.1,
+        "count": 979,
+        "mean_pred_prob": 0.0414,
+        "empirical_freq": 0.0245
+      },
+      {
+        "bin_low": 0.1,
+        "bin_high": 0.2,
+        "count": 290,
+        "mean_pred_prob": 0.1451,
+        "empirical_freq": 0.0793
+      },
+      {
+        "bin_low": 0.2,
+        "bin_high": 0.3,
+        "count": 159,
+        "mean_pred_prob": 0.2469,
+        "empirical_freq": 0.1572
+      },
+      {
+        "bin_low": 0.3,
+        "bin_high": 0.4,
+        "count": 122,
+        "mean_pred_prob": 0.3497,
+        "empirical_freq": 0.2049
+      },
+      {
+        "bin_low": 0.4,
+        "bin_high": 0.5,
+        "count": 104,
+        "mean_pred_prob": 0.4446,
+        "empirical_freq": 0.2885
+      },
+      {
+        "bin_low": 0.5,
+        "bin_high": 0.6,
+        "count": 99,
+        "mean_pred_prob": 0.5509,
+        "empirical_freq": 0.2828
+      },
+      {
+        "bin_low": 0.6,
+        "bin_high": 0.7,
+        "count": 124,
+        "mean_pred_prob": 0.6498,
+        "empirical_freq": 0.5242
+      },
+      {
+        "bin_low": 0.7,
+        "bin_high": 0.8,
+        "count": 140,
+        "mean_pred_prob": 0.7514,
+        "empirical_freq": 0.5429
+      },
+      {
+        "bin_low": 0.8,
+        "bin_high": 0.9,
+        "count": 224,
+        "mean_pred_prob": 0.8572,
+        "empirical_freq": 0.6562
+      },
+      {
+        "bin_low": 0.9,
+        "bin_high": 1.0,
+        "count": 1563,
+        "mean_pred_prob": 0.9701,
+        "empirical_freq": 0.9501
+      }
+    ],
+    "uncertain_rate": 0.08622502628811778,
+    "confident_accuracy": 0.9062140391254315,
+    "confusion_matrix_labels": [
+      "Fake (0)",
+      "Real (1)"
+    ],
+    "confusion_matrix": [
+      [
+        1801,
+        127
+      ],
+      [
+        349,
+        1527
+      ]
+    ],
+    "classification_report": {
+      "Fake (0)": {
+        "precision": 0.8376744186046512,
+        "recall": 0.9341286307053942,
+        "f1-score": 0.8832761157430112,
+        "support": 1928.0
+      },
+      "Real (1)": {
+        "precision": 0.9232164449818622,
+        "recall": 0.8139658848614072,
+        "f1-score": 0.8651558073654391,
+        "support": 1876.0
+      },
+      "accuracy": 0.8748685594111462,
+      "macro avg": {
+        "precision": 0.8804454317932566,
+        "recall": 0.8740472577834006,
+        "f1-score": 0.8742159615542251,
+        "support": 3804.0
+      },
+      "weighted avg": {
+        "precision": 0.8798607596886806,
+        "recall": 0.8748685594111462,
+        "f1-score": 0.8743398122424,
+        "support": 3804.0
+      }
+    }
+  },
+  "v3_fakeddit_text_fallback_test": {
+    "n_samples": 3804,
+    "accuracy": 0.8317560462670873,
+    "balanced_accuracy": 0.831681471126879,
+    "macro_f1": 0.8317084096024421,
+    "precision_fake": 0.831958762886598,
+    "recall_fake": 0.8371369294605809,
+    "f1_fake": 0.8345398138572906,
+    "precision_real": 0.8315450643776824,
+    "recall_real": 0.826226012793177,
+    "f1_real": 0.8288770053475936,
+    "roc_auc": 0.9059865167346433,
+    "pr_auc_fake": 0.9084296010739725,
+    "pr_auc_real": 0.8987090273253693,
+    "brier_score": 0.12214568330929278,
+    "ece": 0.013864161307628721,
+    "calibration_bins": [
+      {
+        "bin_low": 0.0,
+        "bin_high": 0.1,
+        "count": 705,
+        "mean_pred_prob": 0.0592,
+        "empirical_freq": 0.0511
+      },
+      {
+        "bin_low": 0.1,
+        "bin_high": 0.2,
+        "count": 481,
+        "mean_pred_prob": 0.1446,
+        "empirical_freq": 0.1435
+      },
+      {
+        "bin_low": 0.2,
+        "bin_high": 0.3,
+        "count": 259,
+        "mean_pred_prob": 0.2473,
+        "empirical_freq": 0.2317
+      },
+      {
+        "bin_low": 0.3,
+        "bin_high": 0.4,
+        "count": 222,
+        "mean_pred_prob": 0.3491,
+        "empirical_freq": 0.2838
+      },
+      {
+        "bin_low": 0.4,
+        "bin_high": 0.5,
+        "count": 197,
+        "mean_pred_prob": 0.4466,
+        "empirical_freq": 0.4365
+      },
+      {
+        "bin_low": 0.5,
+        "bin_high": 0.6,
+        "count": 177,
+        "mean_pred_prob": 0.5543,
+        "empirical_freq": 0.5254
+      },
+      {
+        "bin_low": 0.6,
+        "bin_high": 0.7,
+        "count": 190,
+        "mean_pred_prob": 0.651,
+        "empirical_freq": 0.6632
+      },
+      {
+        "bin_low": 0.7,
+        "bin_high": 0.8,
+        "count": 234,
+        "mean_pred_prob": 0.7502,
+        "empirical_freq": 0.7479
+      },
+      {
+        "bin_low": 0.8,
+        "bin_high": 0.9,
+        "count": 320,
+        "mean_pred_prob": 0.8546,
+        "empirical_freq": 0.8094
+      },
+      {
+        "bin_low": 0.9,
+        "bin_high": 1.0,
+        "count": 1019,
+        "mean_pred_prob": 0.9466,
+        "empirical_freq": 0.9431
+      }
+    ],
+    "uncertain_rate": 0.15220820189274448,
+    "confident_accuracy": 0.8750387596899225,
+    "confusion_matrix_labels": [
+      "Fake (0)",
+      "Real (1)"
+    ],
+    "confusion_matrix": [
+      [
+        1614,
+        314
+      ],
+      [
+        326,
+        1550
+      ]
+    ],
+    "classification_report": {
+      "Fake (0)": {
+        "precision": 0.831958762886598,
+        "recall": 0.8371369294605809,
+        "f1-score": 0.8345398138572906,
+        "support": 1928.0
+      },
+      "Real (1)": {
+        "precision": 0.8315450643776824,
+        "recall": 0.826226012793177,
+        "f1-score": 0.8288770053475936,
+        "support": 1876.0
+      },
+      "accuracy": 0.8317560462670873,
+      "macro avg": {
+        "precision": 0.8317519136321402,
+        "recall": 0.831681471126879,
+        "f1-score": 0.8317084096024421,
+        "support": 3804.0
+      },
+      "weighted avg": {
+        "precision": 0.8317547412244725,
+        "recall": 0.8317560462670873,
+        "f1-score": 0.8317471143924662,
+        "support": 3804.0
+      }
+    }
+  },
+  "v3_external_news_text_test": {
+    "n_samples": 2400,
+    "accuracy": 0.8725,
+    "balanced_accuracy": 0.8725,
+    "macro_f1": 0.8723581757508343,
+    "precision_fake": 0.8991071428571429,
+    "recall_fake": 0.8391666666666666,
+    "f1_fake": 0.868103448275862,
+    "precision_real": 0.84921875,
+    "recall_real": 0.9058333333333334,
+    "f1_real": 0.8766129032258064,
+    "roc_auc": 0.9516847222222222,
+    "pr_auc_fake": 0.9537467330342994,
+    "pr_auc_real": 0.9535407846094501,
+    "brier_score": 0.0898667385066418,
+    "ece": 0.016113526970148086,
+    "calibration_bins": [
+      {
+        "bin_low": 0.0,
+        "bin_high": 0.1,
+        "count": 766,
+        "mean_pred_prob": 0.0315,
+        "empirical_freq": 0.0287
+      },
+      {
+        "bin_low": 0.1,
+        "bin_high": 0.2,
+        "count": 126,
+        "mean_pred_prob": 0.1484,
+        "empirical_freq": 0.2063
+      },
+      {
+        "bin_low": 0.2,
+        "bin_high": 0.3,
+        "count": 144,
+        "mean_pred_prob": 0.2504,
+        "empirical_freq": 0.2639
+      },
+      {
+        "bin_low": 0.3,
+        "bin_high": 0.4,
+        "count": 142,
+        "mean_pred_prob": 0.3451,
+        "empirical_freq": 0.3873
+      },
+      {
+        "bin_low": 0.4,
+        "bin_high": 0.5,
+        "count": 102,
+        "mean_pred_prob": 0.4445,
+        "empirical_freq": 0.5098
+      },
+      {
+        "bin_low": 0.5,
+        "bin_high": 0.6,
+        "count": 66,
+        "mean_pred_prob": 0.5522,
+        "empirical_freq": 0.5909
+      },
+      {
+        "bin_low": 0.6,
+        "bin_high": 0.7,
+        "count": 62,
+        "mean_pred_prob": 0.6498,
+        "empirical_freq": 0.6935
+      },
+      {
+        "bin_low": 0.7,
+        "bin_high": 0.8,
+        "count": 66,
+        "mean_pred_prob": 0.7446,
+        "empirical_freq": 0.7576
+      },
+      {
+        "bin_low": 0.8,
+        "bin_high": 0.9,
+        "count": 103,
+        "mean_pred_prob": 0.8562,
+        "empirical_freq": 0.835
+      },
+      {
+        "bin_low": 0.9,
+        "bin_high": 1.0,
+        "count": 823,
+        "mean_pred_prob": 0.9664,
+        "empirical_freq": 0.9587
+      }
+    ],
+    "uncertain_rate": 0.11125,
+    "confident_accuracy": 0.9095171120487576,
+    "confusion_matrix_labels": [
+      "Fake (0)",
+      "Real (1)"
+    ],
+    "confusion_matrix": [
+      [
+        1007,
+        193
+      ],
+      [
+        113,
+        1087
+      ]
+    ],
+    "classification_report": {
+      "Fake (0)": {
+        "precision": 0.8991071428571429,
+        "recall": 0.8391666666666666,
+        "f1-score": 0.868103448275862,
+        "support": 1200.0
+      },
+      "Real (1)": {
+        "precision": 0.84921875,
+        "recall": 0.9058333333333334,
+        "f1-score": 0.8766129032258064,
+        "support": 1200.0
+      },
+      "accuracy": 0.8725,
+      "macro avg": {
+        "precision": 0.8741629464285714,
+        "recall": 0.8725,
+        "f1-score": 0.8723581757508343,
+        "support": 2400.0
+      },
+      "weighted avg": {
+        "precision": 0.8741629464285715,
+        "recall": 0.8725,
+        "f1-score": 0.8723581757508343,
+        "support": 2400.0
+      }
+    }
+  },
+  "v3_external_news_multimodal_padded_test": {
+    "n_samples": 2400,
+    "accuracy": 0.8766666666666667,
+    "balanced_accuracy": 0.8766666666666667,
+    "macro_f1": 0.8765733252438823,
+    "precision_fake": 0.8985890652557319,
+    "recall_fake": 0.8491666666666666,
+    "f1_fake": 0.8731790916880892,
+    "precision_real": 0.8570300157977883,
+    "recall_real": 0.9041666666666667,
+    "f1_real": 0.8799675587996756,
+    "roc_auc": 0.9515111111111112,
+    "pr_auc_fake": 0.953221902464063,
+    "pr_auc_real": 0.9537155922607632,
+    "brier_score": 0.08989679005219971,
+    "ece": 0.016273922299345305,
+    "calibration_bins": [
+      {
+        "bin_low": 0.0,
+        "bin_high": 0.1,
+        "count": 768,
+        "mean_pred_prob": 0.0299,
+        "empirical_freq": 0.0299
+      },
+      {
+        "bin_low": 0.1,
+        "bin_high": 0.2,
+        "count": 139,
+        "mean_pred_prob": 0.1535,
+        "empirical_freq": 0.1942
+      },
+      {
+        "bin_low": 0.2,
+        "bin_high": 0.3,
+        "count": 126,
+        "mean_pred_prob": 0.2473,
+        "empirical_freq": 0.2778
+      },
+      {
+        "bin_low": 0.3,
+        "bin_high": 0.4,
+        "count": 136,
+        "mean_pred_prob": 0.342,
+        "empirical_freq": 0.3529
+      },
+      {
+        "bin_low": 0.4,
+        "bin_high": 0.5,
+        "count": 97,
+        "mean_pred_prob": 0.4433,
+        "empirical_freq": 0.4948
+      },
+      {
+        "bin_low": 0.5,
+        "bin_high": 0.6,
+        "count": 52,
+        "mean_pred_prob": 0.551,
+        "empirical_freq": 0.6923
+      },
+      {
+        "bin_low": 0.6,
+        "bin_high": 0.7,
+        "count": 80,
+        "mean_pred_prob": 0.6517,
+        "empirical_freq": 0.675
+      },
+      {
+        "bin_low": 0.7,
+        "bin_high": 0.8,
+        "count": 72,
+        "mean_pred_prob": 0.7536,
+        "empirical_freq": 0.7778
+      },
+      {
+        "bin_low": 0.8,
+        "bin_high": 0.9,
+        "count": 114,
+        "mean_pred_prob": 0.8564,
+        "empirical_freq": 0.7895
+      },
+      {
+        "bin_low": 0.9,
+        "bin_high": 1.0,
+        "count": 816,
+        "mean_pred_prob": 0.965,
+        "empirical_freq": 0.9596
+      }
+    ],
+    "uncertain_rate": 0.09791666666666667,
+    "confident_accuracy": 0.9066974595842956,
+    "confusion_matrix_labels": [
+      "Fake (0)",
+      "Real (1)"
+    ],
+    "confusion_matrix": [
+      [
+        1019,
+        181
+      ],
+      [
+        115,
+        1085
+      ]
+    ],
+    "classification_report": {
+      "Fake (0)": {
+        "precision": 0.8985890652557319,
+        "recall": 0.8491666666666666,
+        "f1-score": 0.8731790916880892,
+        "support": 1200.0
+      },
+      "Real (1)": {
+        "precision": 0.8570300157977883,
+        "recall": 0.9041666666666667,
+        "f1-score": 0.8799675587996756,
+        "support": 1200.0
+      },
+      "accuracy": 0.8766666666666667,
+      "macro avg": {
+        "precision": 0.8778095405267601,
+        "recall": 0.8766666666666667,
+        "f1-score": 0.8765733252438823,
+        "support": 2400.0
+      },
+      "weighted avg": {
+        "precision": 0.8778095405267601,
+        "recall": 0.8766666666666667,
+        "f1-score": 0.8765733252438823,
+        "support": 2400.0
+      }
+    }
+  },
+  "v3_external_news_per_source": {
+    "covid": {
+      "count": 800,
+      "text_fallback": {
+        "n_samples": 800,
+        "accuracy": 0.9075,
+        "balanced_accuracy": 0.9075,
+        "macro_f1": 0.9074994218713867,
+        "precision_fake": 0.9095477386934674,
+        "recall_fake": 0.905,
+        "f1_fake": 0.9072681704260651,
+        "precision_real": 0.9054726368159204,
+        "recall_real": 0.91,
+        "f1_real": 0.9077306733167082,
+        "roc_auc": 0.97019375,
+        "pr_auc_fake": 0.9688440239096658,
+        "pr_auc_real": 0.9735011122326701,
+        "brier_score": 0.06848343676162688,
+        "ece": 0.023851948454976107,
+        "calibration_bins": [
+          {
+            "bin_low": 0.0,
+            "bin_high": 0.1,
+            "count": 319,
+            "mean_pred_prob": 0.0285,
+            "empirical_freq": 0.0282
+          },
+          {
+            "bin_low": 0.1,
+            "bin_high": 0.2,
+            "count": 33,
+            "mean_pred_prob": 0.1361,
+            "empirical_freq": 0.1212
+          },
+          {
+            "bin_low": 0.2,
+            "bin_high": 0.3,
+            "count": 19,
+            "mean_pred_prob": 0.2555,
+            "empirical_freq": 0.3158
+          },
+          {
+            "bin_low": 0.3,
+            "bin_high": 0.4,
+            "count": 17,
+            "mean_pred_prob": 0.3495,
+            "empirical_freq": 0.5882
+          },
+          {
+            "bin_low": 0.4,
+            "bin_high": 0.5,
+            "count": 14,
+            "mean_pred_prob": 0.4531,
+            "empirical_freq": 0.6429
+          },
+          {
+            "bin_low": 0.5,
+            "bin_high": 0.6,
+            "count": 11,
+            "mean_pred_prob": 0.5431,
+            "empirical_freq": 0.6364
+          },
+          {
+            "bin_low": 0.6,
+            "bin_high": 0.7,
+            "count": 14,
+            "mean_pred_prob": 0.6576,
+            "empirical_freq": 0.7857
+          },
+          {
+            "bin_low": 0.7,
+            "bin_high": 0.8,
+            "count": 22,
+            "mean_pred_prob": 0.7425,
+            "empirical_freq": 0.6818
+          },
+          {
+            "bin_low": 0.8,
+            "bin_high": 0.9,
+            "count": 27,
+            "mean_pred_prob": 0.8645,
+            "empirical_freq": 0.8148
+          },
+          {
+            "bin_low": 0.9,
+            "bin_high": 1.0,
+            "count": 324,
+            "mean_pred_prob": 0.9634,
+            "empirical_freq": 0.9475
+          }
+        ],
+        "uncertain_rate": 0.05125,
+        "confident_accuracy": 0.927536231884058,
+        "confusion_matrix_labels": [
+          "Fake (0)",
+          "Real (1)"
+        ],
+        "confusion_matrix": [
+          [
+            362,
+            38
+          ],
+          [
+            36,
+            364
+          ]
+        ],
+        "classification_report": {
+          "Fake (0)": {
+            "precision": 0.9095477386934674,
+            "recall": 0.905,
+            "f1-score": 0.9072681704260651,
+            "support": 400.0
+          },
+          "Real (1)": {
+            "precision": 0.9054726368159204,
+            "recall": 0.91,
+            "f1-score": 0.9077306733167082,
+            "support": 400.0
+          },
+          "accuracy": 0.9075,
+          "macro avg": {
+            "precision": 0.9075101877546938,
+            "recall": 0.9075,
+            "f1-score": 0.9074994218713867,
+            "support": 800.0
+          },
+          "weighted avg": {
+            "precision": 0.9075101877546939,
+            "recall": 0.9075,
+            "f1-score": 0.9074994218713865,
+            "support": 800.0
+          }
+        }
+      },
+      "multimodal_padded": {
+        "n_samples": 800,
+        "accuracy": 0.91625,
+        "balanced_accuracy": 0.91625,
+        "macro_f1": 0.9162393990489421,
+        "precision_fake": 0.9070904645476773,
+        "recall_fake": 0.9275,
+        "f1_fake": 0.9171817058096415,
+        "precision_real": 0.9258312020460358,
+        "recall_real": 0.905,
+        "f1_real": 0.9152970922882427,
+        "roc_auc": 0.969225,
+        "pr_auc_fake": 0.9671113272185555,
+        "pr_auc_real": 0.9730948604815294,
+        "brier_score": 0.06855483876084123,
+        "ece": 0.030909157097339667,
+        "calibration_bins": [
+          {
+            "bin_low": 0.0,
+            "bin_high": 0.1,
+            "count": 317,
+            "mean_pred_prob": 0.0289,
+            "empirical_freq": 0.0315
+          },
+          {
+            "bin_low": 0.1,
+            "bin_high": 0.2,
+            "count": 29,
+            "mean_pred_prob": 0.1419,
+            "empirical_freq": 0.069
+          },
+          {
+            "bin_low": 0.2,
+            "bin_high": 0.3,
+            "count": 17,
+            "mean_pred_prob": 0.2379,
+            "empirical_freq": 0.1765
+          },
+          {
+            "bin_low": 0.3,
+            "bin_high": 0.4,
+            "count": 17,
+            "mean_pred_prob": 0.3418,
+            "empirical_freq": 0.5294
+          },
+          {
+            "bin_low": 0.4,
+            "bin_high": 0.5,
+            "count": 11,
+            "mean_pred_prob": 0.4421,
+            "empirical_freq": 0.4545
+          },
+          {
+            "bin_low": 0.5,
+            "bin_high": 0.6,
+            "count": 13,
+            "mean_pred_prob": 0.5515,
+            "empirical_freq": 0.7692
+          },
+          {
+            "bin_low": 0.6,
+            "bin_high": 0.7,
+            "count": 17,
+            "mean_pred_prob": 0.656,
+            "empirical_freq": 0.7059
+          },
+          {
+            "bin_low": 0.7,
+            "bin_high": 0.8,
+            "count": 20,
+            "mean_pred_prob": 0.7627,
+            "empirical_freq": 0.9
+          },
+          {
+            "bin_low": 0.8,
+            "bin_high": 0.9,
+            "count": 33,
+            "mean_pred_prob": 0.8619,
+            "empirical_freq": 0.6364
+          },
+          {
+            "bin_low": 0.9,
+            "bin_high": 1.0,
+            "count": 326,
+            "mean_pred_prob": 0.9618,
+            "empirical_freq": 0.9509
+          }
+        ],
+        "uncertain_rate": 0.045,
+        "confident_accuracy": 0.9280104712041884,
+        "confusion_matrix_labels": [
+          "Fake (0)",
+          "Real (1)"
+        ],
+        "confusion_matrix": [
+          [
+            371,
+            29
+          ],
+          [
+            38,
+            362
+          ]
+        ],
+        "classification_report": {
+          "Fake (0)": {
+            "precision": 0.9070904645476773,
+            "recall": 0.9275,
+            "f1-score": 0.9171817058096415,
+            "support": 400.0
+          },
+          "Real (1)": {
+            "precision": 0.9258312020460358,
+            "recall": 0.905,
+            "f1-score": 0.9152970922882427,
+            "support": 400.0
+          },
+          "accuracy": 0.91625,
+          "macro avg": {
+            "precision": 0.9164608332968565,
+            "recall": 0.91625,
+            "f1-score": 0.9162393990489421,
+            "support": 800.0
+          },
+          "weighted avg": {
+            "precision": 0.9164608332968566,
+            "recall": 0.91625,
+            "f1-score": 0.9162393990489421,
+            "support": 800.0
+          }
+        }
+      }
+    },
+    "gonzalo": {
+      "count": 800,
+      "text_fallback": {
+        "n_samples": 800,
+        "accuracy": 0.96625,
+        "balanced_accuracy": 0.96625,
+        "macro_f1": 0.9662486815891246,
+        "precision_fake": 0.9721518987341772,
+        "recall_fake": 0.96,
+        "f1_fake": 0.9660377358490566,
+        "precision_real": 0.9604938271604938,
+        "recall_real": 0.9725,
+        "f1_real": 0.9664596273291925,
+        "roc_auc": 0.9950749999999999,
+        "pr_auc_fake": 0.996099129004306,
+        "pr_auc_real": 0.9922280021012467,
+        "brier_score": 0.024532958066131275,
+        "ece": 0.0266038162261248,
+        "calibration_bins": [
+          {
+            "bin_low": 0.0,
+            "bin_high": 0.1,
+            "count": 383,
+            "mean_pred_prob": 0.0284,
+            "empirical_freq": 0.0078
+          },
+          {
+            "bin_low": 0.1,
+            "bin_high": 0.2,
+            "count": 7,
+            "mean_pred_prob": 0.1392,
+            "empirical_freq": 0.4286
+          },
+          {
+            "bin_low": 0.2,
+            "bin_high": 0.3,
+            "count": 4,
+            "mean_pred_prob": 0.221,
+            "empirical_freq": 0.75
+          },
+          {
+            "bin_low": 0.3,
+            "bin_high": 0.4,
+            "count": 5,
+            "mean_pred_prob": 0.3423,
+            "empirical_freq": 0.6
+          },
+          {
+            "bin_low": 0.4,
+            "bin_high": 0.5,
+            "count": 6,
+            "mean_pred_prob": 0.4458,
+            "empirical_freq": 0.6667
+          },
+          {
+            "bin_low": 0.5,
+            "bin_high": 0.6,
+            "count": 4,
+            "mean_pred_prob": 0.5616,
+            "empirical_freq": 0.75
+          },
+          {
+            "bin_low": 0.6,
+            "bin_high": 0.7,
+            "count": 7,
+            "mean_pred_prob": 0.6445,
+            "empirical_freq": 0.7143
+          },
+          {
+            "bin_low": 0.7,
+            "bin_high": 0.8,
+            "count": 10,
+            "mean_pred_prob": 0.7659,
+            "empirical_freq": 0.8
+          },
+          {
+            "bin_low": 0.8,
+            "bin_high": 0.9,
+            "count": 9,
+            "mean_pred_prob": 0.8416,
+            "empirical_freq": 0.7778
+          },
+          {
+            "bin_low": 0.9,
+            "bin_high": 1.0,
+            "count": 365,
+            "mean_pred_prob": 0.9768,
+            "empirical_freq": 0.989
+          }
+        ],
+        "uncertain_rate": 0.02,
+        "confident_accuracy": 0.9757653061224489,
+        "confusion_matrix_labels": [
+          "Fake (0)",
+          "Real (1)"
+        ],
+        "confusion_matrix": [
+          [
+            384,
+            16
+          ],
+          [
+            11,
+            389
+          ]
+        ],
+        "classification_report": {
+          "Fake (0)": {
+            "precision": 0.9721518987341772,
+            "recall": 0.96,
+            "f1-score": 0.9660377358490566,
+            "support": 400.0
+          },
+          "Real (1)": {
+            "precision": 0.9604938271604938,
+            "recall": 0.9725,
+            "f1-score": 0.9664596273291925,
+            "support": 400.0
+          },
+          "accuracy": 0.96625,
+          "macro avg": {
+            "precision": 0.9663228629473355,
+            "recall": 0.96625,
+            "f1-score": 0.9662486815891246,
+            "support": 800.0
+          },
+          "weighted avg": {
+            "precision": 0.9663228629473355,
+            "recall": 0.96625,
+            "f1-score": 0.9662486815891246,
+            "support": 800.0
+          }
+        }
+      },
+      "multimodal_padded": {
+        "n_samples": 800,
+        "accuracy": 0.96375,
+        "balanced_accuracy": 0.96375,
+        "macro_f1": 0.9637494902272064,
+        "precision_fake": 0.9672544080604534,
+        "recall_fake": 0.96,
+        "f1_fake": 0.9636135508155583,
+        "precision_real": 0.9602977667493796,
+        "recall_real": 0.9675,
+        "f1_real": 0.9638854296388543,
+        "roc_auc": 0.9948187500000001,
+        "pr_auc_fake": 0.9956147860617861,
+        "pr_auc_real": 0.9935334840499728,
+        "brier_score": 0.02691157284164899,
+        "ece": 0.02962186984717842,
+        "calibration_bins": [
+          {
+            "bin_low": 0.0,
+            "bin_high": 0.1,
+            "count": 380,
+            "mean_pred_prob": 0.0243,
+            "empirical_freq": 0.0053
+          },
+          {
+            "bin_low": 0.1,
+            "bin_high": 0.2,
+            "count": 13,
+            "mean_pred_prob": 0.1363,
+            "empirical_freq": 0.5385
+          },
+          {
+            "bin_low": 0.2,
+            "bin_high": 0.3,
+            "count": 1,
+            "mean_pred_prob": 0.2413,
+            "empirical_freq": 1.0
+          },
+          {
+            "bin_low": 0.3,
+            "bin_high": 0.4,
+            "count": 6,
+            "mean_pred_prob": 0.3273,
+            "empirical_freq": 0.5
+          },
+          {
+            "bin_low": 0.4,
+            "bin_high": 0.5,
+            "count": 3,
+            "mean_pred_prob": 0.4593,
+            "empirical_freq": 1.0
+          },
+          {
+            "bin_low": 0.5,
+            "bin_high": 0.6,
+            "count": 7,
+            "mean_pred_prob": 0.5405,
+            "empirical_freq": 0.7143
+          },
+          {
+            "bin_low": 0.6,
+            "bin_high": 0.7,
+            "count": 6,
+            "mean_pred_prob": 0.6713,
+            "empirical_freq": 0.8333
+          },
+          {
+            "bin_low": 0.7,
+            "bin_high": 0.8,
+            "count": 7,
+            "mean_pred_prob": 0.7608,
+            "empirical_freq": 0.7143
+          },
+          {
+            "bin_low": 0.8,
+            "bin_high": 0.9,
+            "count": 12,
+            "mean_pred_prob": 0.8519,
+            "empirical_freq": 0.75
+          },
+          {
+            "bin_low": 0.9,
+            "bin_high": 1.0,
+            "count": 365,
+            "mean_pred_prob": 0.9751,
+            "empirical_freq": 0.9863
+          }
+        ],
+        "uncertain_rate": 0.015,
+        "confident_accuracy": 0.9695431472081218,
+        "confusion_matrix_labels": [
+          "Fake (0)",
+          "Real (1)"
+        ],
+        "confusion_matrix": [
+          [
+            384,
+            16
+          ],
+          [
+            13,
+            387
+          ]
+        ],
+        "classification_report": {
+          "Fake (0)": {
+            "precision": 0.9672544080604534,
+            "recall": 0.96,
+            "f1-score": 0.9636135508155583,
+            "support": 400.0
+          },
+          "Real (1)": {
+            "precision": 0.9602977667493796,
+            "recall": 0.9675,
+            "f1-score": 0.9638854296388543,
+            "support": 400.0
+          },
+          "accuracy": 0.96375,
+          "macro avg": {
+            "precision": 0.9637760874049165,
+            "recall": 0.96375,
+            "f1-score": 0.9637494902272064,
+            "support": 800.0
+          },
+          "weighted avg": {
+            "precision": 0.9637760874049165,
+            "recall": 0.96375,
+            "f1-score": 0.9637494902272062,
+            "support": 800.0
+          }
+        }
+      }
+    },
+    "liar2": {
+      "count": 800,
+      "text_fallback": {
+        "n_samples": 800,
+        "accuracy": 0.74375,
+        "balanced_accuracy": 0.7437499999999999,
+        "macro_f1": 0.7415984029520807,
+        "precision_fake": 0.7981651376146789,
+        "recall_fake": 0.6525,
+        "f1_fake": 0.7180192572214581,
+        "precision_real": 0.7061310782241015,
+        "recall_real": 0.835,
+        "f1_real": 0.7651775486827033,
+        "roc_auc": 0.80909375,
+        "pr_auc_fake": 0.8149897219319875,
+        "pr_auc_real": 0.7811542784277077,
+        "brier_score": 0.17658382069216724,
+        "ece": 0.03163041502237319,
+        "calibration_bins": [
+          {
+            "bin_low": 0.0,
+            "bin_high": 0.1,
+            "count": 64,
+            "mean_pred_prob": 0.0645,
+            "empirical_freq": 0.1562
+          },
+          {
+            "bin_low": 0.1,
+            "bin_high": 0.2,
+            "count": 86,
+            "mean_pred_prob": 0.1539,
+            "empirical_freq": 0.2209
+          },
+          {
+            "bin_low": 0.2,
+            "bin_high": 0.3,
+            "count": 121,
+            "mean_pred_prob": 0.2506,
+            "empirical_freq": 0.2397
+          },
+          {
+            "bin_low": 0.3,
+            "bin_high": 0.4,
+            "count": 120,
+            "mean_pred_prob": 0.3446,
+            "empirical_freq": 0.35
+          },
+          {
+            "bin_low": 0.4,
+            "bin_high": 0.5,
+            "count": 82,
+            "mean_pred_prob": 0.4429,
+            "empirical_freq": 0.4756
+          },
+          {
+            "bin_low": 0.5,
+            "bin_high": 0.6,
+            "count": 51,
+            "mean_pred_prob": 0.5535,
+            "empirical_freq": 0.5686
+          },
+          {
+            "bin_low": 0.6,
+            "bin_high": 0.7,
+            "count": 41,
+            "mean_pred_prob": 0.6481,
+            "empirical_freq": 0.6585
+          },
+          {
+            "bin_low": 0.7,
+            "bin_high": 0.8,
+            "count": 34,
+            "mean_pred_prob": 0.7398,
+            "empirical_freq": 0.7941
+          },
+          {
+            "bin_low": 0.8,
+            "bin_high": 0.9,
+            "count": 67,
+            "mean_pred_prob": 0.8548,
+            "empirical_freq": 0.8507
+          },
+          {
+            "bin_low": 0.9,
+            "bin_high": 1.0,
+            "count": 134,
+            "mean_pred_prob": 0.9455,
+            "empirical_freq": 0.903
+          }
+        ],
+        "uncertain_rate": 0.2625,
+        "confident_accuracy": 0.7983050847457627,
+        "confusion_matrix_labels": [
+          "Fake (0)",
+          "Real (1)"
+        ],
+        "confusion_matrix": [
+          [
+            261,
+            139
+          ],
+          [
+            66,
+            334
+          ]
+        ],
+        "classification_report": {
+          "Fake (0)": {
+            "precision": 0.7981651376146789,
+            "recall": 0.6525,
+            "f1-score": 0.7180192572214581,
+            "support": 400.0
+          },
+          "Real (1)": {
+            "precision": 0.7061310782241015,
+            "recall": 0.835,
+            "f1-score": 0.7651775486827033,
+            "support": 400.0
+          },
+          "accuracy": 0.74375,
+          "macro avg": {
+            "precision": 0.7521481079193901,
+            "recall": 0.7437499999999999,
+            "f1-score": 0.7415984029520807,
+            "support": 800.0
+          },
+          "weighted avg": {
+            "precision": 0.7521481079193901,
+            "recall": 0.74375,
+            "f1-score": 0.7415984029520807,
+            "support": 800.0
+          }
+        }
+      },
+      "multimodal_padded": {
+        "n_samples": 800,
+        "accuracy": 0.75,
+        "balanced_accuracy": 0.75,
+        "macro_f1": 0.7479584635547938,
+        "precision_fake": 0.8048780487804879,
+        "recall_fake": 0.66,
+        "f1_fake": 0.7252747252747253,
+        "precision_real": 0.711864406779661,
+        "recall_real": 0.84,
+        "f1_real": 0.7706422018348624,
+        "roc_auc": 0.8156125000000001,
+        "pr_auc_fake": 0.8202468329546609,
+        "pr_auc_real": 0.7818361422556044,
+        "brier_score": 0.1742239585541089,
+        "ece": 0.03643307313323021,
+        "calibration_bins": [
+          {
+            "bin_low": 0.0,
+            "bin_high": 0.1,
+            "count": 71,
+            "mean_pred_prob": 0.0643,
+            "empirical_freq": 0.1549
+          },
+          {
+            "bin_low": 0.1,
+            "bin_high": 0.2,
+            "count": 97,
+            "mean_pred_prob": 0.1593,
+            "empirical_freq": 0.1856
+          },
+          {
+            "bin_low": 0.2,
+            "bin_high": 0.3,
+            "count": 108,
+            "mean_pred_prob": 0.2488,
+            "empirical_freq": 0.287
+          },
+          {
+            "bin_low": 0.3,
+            "bin_high": 0.4,
+            "count": 113,
+            "mean_pred_prob": 0.3429,
+            "empirical_freq": 0.3186
+          },
+          {
+            "bin_low": 0.4,
+            "bin_high": 0.5,
+            "count": 83,
+            "mean_pred_prob": 0.4429,
+            "empirical_freq": 0.4819
+          },
+          {
+            "bin_low": 0.5,
+            "bin_high": 0.6,
+            "count": 32,
+            "mean_pred_prob": 0.5531,
+            "empirical_freq": 0.6562
+          },
+          {
+            "bin_low": 0.6,
+            "bin_high": 0.7,
+            "count": 57,
+            "mean_pred_prob": 0.6484,
+            "empirical_freq": 0.6491
+          },
+          {
+            "bin_low": 0.7,
+            "bin_high": 0.8,
+            "count": 45,
+            "mean_pred_prob": 0.7484,
+            "empirical_freq": 0.7333
+          },
+          {
+            "bin_low": 0.8,
+            "bin_high": 0.9,
+            "count": 69,
+            "mean_pred_prob": 0.8546,
+            "empirical_freq": 0.8696
+          },
+          {
+            "bin_low": 0.9,
+            "bin_high": 1.0,
+            "count": 125,
+            "mean_pred_prob": 0.944,
+            "empirical_freq": 0.904
+          }
+        ],
+        "uncertain_rate": 0.23375,
+        "confident_accuracy": 0.799347471451876,
+        "confusion_matrix_labels": [
+          "Fake (0)",
+          "Real (1)"
+        ],
+        "confusion_matrix": [
+          [
+            264,
+            136
+          ],
+          [
+            64,
+            336
+          ]
+        ],
+        "classification_report": {
+          "Fake (0)": {
+            "precision": 0.8048780487804879,
+            "recall": 0.66,
+            "f1-score": 0.7252747252747253,
+            "support": 400.0
+          },
+          "Real (1)": {
+            "precision": 0.711864406779661,
+            "recall": 0.84,
+            "f1-score": 0.7706422018348624,
+            "support": 400.0
+          },
+          "accuracy": 0.75,
+          "macro avg": {
+            "precision": 0.7583712277800745,
+            "recall": 0.75,
+            "f1-score": 0.7479584635547938,
+            "support": 800.0
+          },
+          "weighted avg": {
+            "precision": 0.7583712277800746,
+            "recall": 0.75,
+            "f1-score": 0.7479584635547938,
+            "support": 800.0
+          }
+        }
+      }
+    }
+  },
+  "error_analysis": {
+    "total": 3804,
+    "false_positives_real_as_fake": 239,
+    "false_negatives_fake_as_real": 181,
+    "subgroups": {
+      "by_text_length": {
+        "15+ words": {
+          "count": 355,
+          "accuracy": 0.8648,
+          "fp_real_as_fake": 30,
+          "fn_fake_as_real": 18,
+          "mean_confidence": 0.8733
+        },
+        "5-8 words": {
+          "count": 1195,
+          "accuracy": 0.8778,
+          "fp_real_as_fake": 72,
+          "fn_fake_as_real": 74,
+          "mean_confidence": 0.8762
+        },
+        "9-14 words": {
+          "count": 1019,
+          "accuracy": 0.8871,
+          "fp_real_as_fake": 56,
+          "fn_fake_as_real": 59,
+          "mean_confidence": 0.8891
+        },
+        "<=4 words": {
+          "count": 1235,
+          "accuracy": 0.9101,
+          "fp_real_as_fake": 81,
+          "fn_fake_as_real": 30,
+          "mean_confidence": 0.9098
+        }
+      },
+      "by_domain_category": {
+        "Image Hosting": {
+          "count": 1919,
+          "accuracy": 0.8489,
+          "fp_real_as_fake": 173,
+          "fn_fake_as_real": 117,
+          "mean_confidence": 0.8561
+        },
+        "News Publisher": {
+          "count": 151,
+          "accuracy": 0.9272,
+          "fp_real_as_fake": 10,
+          "fn_fake_as_real": 1,
+          "mean_confidence": 0.927
+        },
+        "Unknown": {
+          "count": 993,
+          "accuracy": 0.9799,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 20,
+          "mean_confidence": 0.9515
+        },
+        "other": {
+          "count": 741,
+          "accuracy": 0.8664,
+          "fp_real_as_fake": 56,
+          "fn_fake_as_real": 43,
+          "mean_confidence": 0.8894
+        }
+      },
+      "by_missing_domain": {
+        "False": {
+          "count": 2811,
+          "accuracy": 0.8577,
+          "fp_real_as_fake": 239,
+          "fn_fake_as_real": 161,
+          "mean_confidence": 0.8687
+        },
+        "True": {
+          "count": 993,
+          "accuracy": 0.9799,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 20,
+          "mean_confidence": 0.9515
+        }
+      },
+      "by_confidence_bin": {
+        "0.50-0.65 (Uncertain)": {
+          "count": 305,
+          "accuracy": 0.5705,
+          "fp_real_as_fake": 80,
+          "fn_fake_as_real": 51,
+          "mean_confidence": 0.5751
+        },
+        "0.65-0.80": {
+          "count": 432,
+          "accuracy": 0.7153,
+          "fp_real_as_fake": 67,
+          "fn_fake_as_real": 56,
+          "mean_confidence": 0.7312
+        },
+        "0.80-0.95": {
+          "count": 1241,
+          "accuracy": 0.8928,
+          "fp_real_as_fake": 72,
+          "fn_fake_as_real": 61,
+          "mean_confidence": 0.8959
+        },
+        "0.95-1.00": {
+          "count": 1826,
+          "accuracy": 0.9819,
+          "fp_real_as_fake": 20,
+          "fn_fake_as_real": 13,
+          "mean_confidence": 0.9768
+        }
+      },
+      "by_subreddit": {
+        "confusing_perspective": {
+          "count": 43,
+          "accuracy": 0.6977,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 13,
+          "mean_confidence": 0.8213
+        },
+        "fakealbumcovers": {
+          "count": 107,
+          "accuracy": 0.972,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 3,
+          "mean_confidence": 0.9267
+        },
+        "fakehistoryporn": {
+          "count": 186,
+          "accuracy": 0.8978,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 19,
+          "mean_confidence": 0.8824
+        },
+        "mildlyinteresting": {
+          "count": 668,
+          "accuracy": 0.8638,
+          "fp_real_as_fake": 91,
+          "fn_fake_as_real": 0,
+          "mean_confidence": 0.864
+        },
+        "misleadingthumbnails": {
+          "count": 89,
+          "accuracy": 0.764,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 21,
+          "mean_confidence": 0.7723
+        },
+        "neutralnews": {
+          "count": 67,
+          "accuracy": 0.9552,
+          "fp_real_as_fake": 3,
+          "fn_fake_as_real": 0,
+          "mean_confidence": 0.9279
+        },
+        "nottheonion": {
+          "count": 293,
+          "accuracy": 0.8737,
+          "fp_real_as_fake": 37,
+          "fn_fake_as_real": 0,
+          "mean_confidence": 0.8945
+        },
+        "pareidolia": {
+          "count": 252,
+          "accuracy": 0.7976,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 51,
+          "mean_confidence": 0.8329
+        },
+        "photoshopbattles": {
+          "count": 489,
+          "accuracy": 0.8323,
+          "fp_real_as_fake": 82,
+          "fn_fake_as_real": 0,
+          "mean_confidence": 0.847
+        },
+        "pic": {
+          "count": 42,
+          "accuracy": 0.7143,
+          "fp_real_as_fake": 12,
+          "fn_fake_as_real": 0,
+          "mean_confidence": 0.7939
+        },
+        "propagandaposters": {
+          "count": 77,
+          "accuracy": 0.9481,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 4,
+          "mean_confidence": 0.9201
+        },
+        "psbattle_artwork": {
+          "count": 993,
+          "accuracy": 0.9799,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 20,
+          "mean_confidence": 0.9515
+        },
+        "satire": {
+          "count": 25,
+          "accuracy": 0.56,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 11,
+          "mean_confidence": 0.795
+        },
+        "savedyouaclick": {
+          "count": 46,
+          "accuracy": 0.7826,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 10,
+          "mean_confidence": 0.8743
+        },
+        "subredditsimulator": {
+          "count": 69,
+          "accuracy": 0.7826,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 15,
+          "mean_confidence": 0.8572
+        },
+        "theonion": {
+          "count": 39,
+          "accuracy": 0.6667,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 13,
+          "mean_confidence": 0.8054
+        },
+        "upliftingnews": {
+          "count": 218,
+          "accuracy": 0.9771,
+          "fp_real_as_fake": 5,
+          "fn_fake_as_real": 0,
+          "mean_confidence": 0.9283
+        },
+        "usanews": {
+          "count": 48,
+          "accuracy": 0.8333,
+          "fp_real_as_fake": 8,
+          "fn_fake_as_real": 0,
+          "mean_confidence": 0.8895
+        },
+        "usnews": {
+          "count": 51,
+          "accuracy": 0.9804,
+          "fp_real_as_fake": 1,
+          "fn_fake_as_real": 0,
+          "mean_confidence": 0.9312
+        },
+        "waterfordwhispersnews": {
+          "count": 2,
+          "accuracy": 0.5,
+          "fp_real_as_fake": 0,
+          "fn_fake_as_real": 1,
+          "mean_confidence": 0.8381
+        }
+      },
+      "by_clip_similarity": {
+        "High sim": {
+          "count": 1268,
+          "accuracy": 0.8872,
+          "fp_real_as_fake": 64,
+          "fn_fake_as_real": 79,
+          "mean_confidence": 0.8876
+        },
+        "Low sim": {
+          "count": 1268,
+          "accuracy": 0.9203,
+          "fp_real_as_fake": 63,
+          "fn_fake_as_real": 38,
+          "mean_confidence": 0.9172
+        },
+        "Mid sim": {
+          "count": 1268,
+          "accuracy": 0.8612,
+          "fp_real_as_fake": 112,
+          "fn_fake_as_real": 64,
+          "mean_confidence": 0.8661
+        }
+      }
+    },
+    "top_false_positives": [
+      {
+        "id": "d60kfx",
+        "clean_title": "someone caption this",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.9869399070739746,
+        "subreddit": "mildlyinteresting"
+      },
+      {
+        "id": "v3bzd",
+        "clean_title": "bending it",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.9845160841941833,
+        "subreddit": "photoshopbattles"
+      },
+      {
+        "id": "4eph6e",
+        "clean_title": "operation star wars",
+        "domain_category": "other",
+        "prob_fake": 0.9764333367347717,
+        "subreddit": "photoshopbattles"
+      },
+      {
+        "id": "25uae3",
+        "clean_title": "godzilla roaring",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.9740587472915649,
+        "subreddit": "photoshopbattles"
+      },
+      {
+        "id": "75qbs",
+        "clean_title": "ftw",
+        "domain_category": "other",
+        "prob_fake": 0.9688164591789246,
+        "subreddit": "pic"
+      },
+      {
+        "id": "coongy",
+        "clean_title": "a fan after being on for years yes thats dust",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.9663874506950378,
+        "subreddit": "mildlyinteresting"
+      },
+      {
+        "id": "7r78eh",
+        "clean_title": "operation childrens books",
+        "domain_category": "other",
+        "prob_fake": 0.9663344621658325,
+        "subreddit": "photoshopbattles"
+      },
+      {
+        "id": "170zdk",
+        "clean_title": "antiabortion poster",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.9658647775650024,
+        "subreddit": "photoshopbattles"
+      },
+      {
+        "id": "2wh7dx",
+        "clean_title": "the daily caller apologizes for kill all the jews headline blames hungover editor",
+        "domain_category": "other",
+        "prob_fake": 0.965589165687561,
+        "subreddit": "nottheonion"
+      },
+      {
+        "id": "3kq6oq",
+        "clean_title": "walking dead season poster",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.9649752974510193,
+        "subreddit": "photoshopbattles"
+      }
+    ],
+    "top_false_negatives": [
+      {
+        "id": "54vveh",
+        "clean_title": "packers kick returner finds loophole in nfl rulebook",
+        "domain_category": "other",
+        "prob_fake": 0.011242568492889404,
+        "subreddit": "savedyouaclick"
+      },
+      {
+        "id": "5cb5rx",
+        "clean_title": "korean war veteran reacts to kim jong ils death pyongyang north korea",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.013551175594329834,
+        "subreddit": "fakehistoryporn"
+      },
+      {
+        "id": "6nrwno",
+        "clean_title": "a bus flipped in mexico are different sizes and have different shades of poptart on them",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.02555137872695923,
+        "subreddit": "subredditsimulator"
+      },
+      {
+        "id": "8888rj",
+        "clean_title": "uk politician says those accused of rape in their reviews to protect net neutrality",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.02652144432067871,
+        "subreddit": "subredditsimulator"
+      },
+      {
+        "id": "8stg3t",
+        "clean_title": "this eggplant",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.02891838550567627,
+        "subreddit": "pareidolia"
+      },
+      {
+        "id": "cy9ata",
+        "clean_title": "this worried swing set",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.030190587043762207,
+        "subreddit": "pareidolia"
+      },
+      {
+        "id": "bi2l8a",
+        "clean_title": "this happy fry zoom in at top of fry",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.030318498611450195,
+        "subreddit": "pareidolia"
+      },
+      {
+        "id": "capjpi",
+        "clean_title": "this tiptoeing monkey",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.032278478145599365,
+        "subreddit": "confusing_perspective"
+      },
+      {
+        "id": "6uho4p",
+        "clean_title": "cool teacher lets students call him by first name in bed",
+        "domain_category": "other",
+        "prob_fake": 0.03649640083312988,
+        "subreddit": "satire"
+      },
+      {
+        "id": "8nbup4",
+        "clean_title": "antifa attacks white supremacists in charleston",
+        "domain_category": "Image Hosting",
+        "prob_fake": 0.03811025619506836,
+        "subreddit": "fakehistoryporn"
+      }
+    ]
+  },
+  "shap_validation": {
+    "samples_checked": 50,
+    "max_additivity_error_logits": 8.881784197001252e-16,
+    "mean_abs_modality_contribution": {
+      "Text": 1.8606,
+      "NLI Plausibility": 0.0577,
+      "Image": 0.7731,
+      "Image-Text Interaction": 0.8896
+    }
+  }
+}
